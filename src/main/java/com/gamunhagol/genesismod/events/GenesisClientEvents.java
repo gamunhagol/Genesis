@@ -47,7 +47,7 @@ public class GenesisClientEvents {
         event.registerSpriteSet(GenesisParticles.FAILED_STAR.get(), FailedStarParticle.Provider::new);
         event.registerSpriteSet(GenesisParticles.BLUE_STAR.get(), BlueStarParticle.Provider::new);
         event.registerSpriteSet(GenesisParticles.DIMENSION_STAR.get(), DimensionStarParticle.Provider::new);
-        event.registerSpriteSet(GenesisParticles.MAGIC_LIGHTNING.get(), MagicLightningParticle.Provider::new);
+        event.registerSpecial(GenesisParticles.LIGHTNING_BOLT.get(), new LightningBoltParticle.Provider());
         event.registerSpriteSet(GenesisParticles.DIVINE_LIGHT.get(), LightBeamParticle.Provider::new);
         event.registerSpriteSet(GenesisParticles.MAGICAL_LIGHT.get(), LightBeamParticle.Provider::new);
         event.registerSpriteSet(GenesisParticles.TWINKLING_STAR.get(), TwinklingStarParticle.Provider::new);

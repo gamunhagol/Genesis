@@ -252,10 +252,8 @@ public class RegisterModels {
         event.registerLayerDefinition(ModModelLayers.STORM_SEGMENT_3_LAYER, StormSegment3Model::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.STORM_SEGMENT_4_LAYER, StormSegment4Model::createBodyLayer);
 
-        event.registerLayerDefinition(ModModelLayers.LIGHTNING_ARROW_LAYER, LightningArrowModel::createBodyLayer);
-        event.registerLayerDefinition(ModModelLayers.LIGHTNING_SPEAR_LAYER, LightningSpearModel::createBodyLayer);
 
-        event.registerLayerDefinition(ModModelLayers.VALA_ARROW_LAYER, ValaArrowModel::createBodyLayer);
+
 
         event.registerLayerDefinition(ModModelLayers.ROOT_ENTANGLE_LAYER, RootEntangleModel::createBodyLayer);
         event.registerLayerDefinition(ModModelLayers.ROOT_SPEAR_LAYER, RootSpearModel::createBodyLayer);
@@ -302,7 +300,7 @@ public class RegisterModels {
         event.registerEntityRenderer(GenesisEntities.SMALL_MAGIC_METEOR.get(), SmallMagicMeteorRenderer::new);
         event.registerEntityRenderer(GenesisEntities.FAINT_STAR.get(), NoopRenderer::new);
         event.registerEntityRenderer(GenesisEntities.FAILED_STAR.get(), NoopRenderer::new);
-        event.registerEntityRenderer(GenesisEntities.DIMENSIONAL_STAR.get(), NoopRenderer::new);
+        event.registerEntityRenderer(GenesisEntities.DIMENSIONAL_STAR.get(), DimensionalStarRenderer::new);
         event.registerEntityRenderer(GenesisEntities.MAGIC_SWORD.get(), MagicSwordRenderer::new);
         event.registerEntityRenderer(GenesisEntities.MAGIC_DOMAIN.get(), MagicDomainRenderer::new);
         event.registerEntityRenderer(GenesisEntities.SEA_OF_STARS.get(), SeaOfStarsRenderer::new);

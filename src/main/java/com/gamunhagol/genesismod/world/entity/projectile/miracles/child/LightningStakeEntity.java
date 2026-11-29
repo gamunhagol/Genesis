@@ -1,12 +1,14 @@
 package com.gamunhagol.genesismod.world.entity.projectile.miracles.child;
 
 import com.gamunhagol.genesismod.api.DamageSnapshot;
+import com.gamunhagol.genesismod.client.particle.LightningBoltParticleOptions;
 import com.gamunhagol.genesismod.world.capability.projectile.ProjectileStatsProvider;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities;
 import com.gamunhagol.genesismod.world.entity.projectile.magic.MagicEntity;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
@@ -17,7 +19,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.ItemSupplier;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
@@ -35,7 +36,17 @@ public class LightningStakeEntity extends MagicEntity implements ItemSupplier {
     private static final double AOE_RADIUS = 3.5D;
     private static final EntityDataAccessor<Integer> DATA_HOLD_TICKS = SynchedEntityData.defineId(LightningStakeEntity.class, EntityDataSerializers.INT);
 
+    private static final LightningBoltParticleOptions SPAWN_SPARK =
+            LightningBoltParticleOptions.of(1.0F, 0.96F, 0.82F, 1.0F, 0.85F, 0.12F, 0.45F, 8);
+
+    private static final LightningBoltParticleOptions HIT_BURST =
+            LightningBoltParticleOptions.of(1.0F, 0.96F, 0.82F, 1.0F, 0.85F, 0.12F, 2.1F, 12);
+
+    private static final LightningBoltParticleOptions HIT_BURST_ORANGE =
+            LightningBoltParticleOptions.of(1.0F, 0.90F, 0.70F, 1.0F, 0.65F, 0.08F, 2.5F, 10);
+
     private Vec3 pendingDir = new Vec3(0, -1, 0);
+    private boolean spawnedEffect = false;
 
     public LightningStakeEntity(EntityType<? extends LightningStakeEntity> entityType, Level level) {
         super(entityType, level);
@@ -103,6 +114,11 @@ public class LightningStakeEntity extends MagicEntity implements ItemSupplier {
                 this.setXRot(90.0F);
                 this.yRotO = this.getYRot();
                 this.xRotO = this.getXRot();
+
+                if (!this.spawnedEffect && this.level() instanceof ServerLevel serverLevel) {
+                    this.spawnedEffect = true;
+                    serverLevel.sendParticles(SPAWN_SPARK, handPos.x, handPos.y, handPos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+                }
             }
 
             if (!this.level().isClientSide) {
@@ -155,7 +171,7 @@ public class LightningStakeEntity extends MagicEntity implements ItemSupplier {
     protected void onHitEntity(EntityHitResult result) {
         if (this.isHit() || this.getHoldTicks() > 0) return;
         super.onHitEntity(result);
-        if (!this.level().isClientSide) {
+        if (this.level() instanceof ServerLevel serverLevel) {
             Entity target = result.getEntity();
             Entity owner = this.getOwner();
 
@@ -166,8 +182,11 @@ public class LightningStakeEntity extends MagicEntity implements ItemSupplier {
                     .orElseGet(() -> this.damageSources().indirectMagic(this, owner));
             target.hurt(source, 1.0F);
 
-            applyAreaDamage(result.getLocation(), target);
-            this.triggerHit(result.getLocation());
+            Vec3 hitLoc = result.getLocation();
+            applyAreaDamage(hitLoc, target);
+            serverLevel.sendParticles(HIT_BURST, hitLoc.x, hitLoc.y, hitLoc.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+            serverLevel.sendParticles(HIT_BURST_ORANGE, hitLoc.x, hitLoc.y, hitLoc.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+            this.discard();
         }
     }
 
@@ -175,9 +194,12 @@ public class LightningStakeEntity extends MagicEntity implements ItemSupplier {
     protected void onHitBlock(BlockHitResult result) {
         if (this.isHit() || this.getHoldTicks() > 0) return;
         super.onHitBlock(result);
-        if (!this.level().isClientSide) {
-            applyAreaDamage(result.getLocation(), null);
-            this.triggerHit(result.getLocation());
+        if (this.level() instanceof ServerLevel serverLevel) {
+            Vec3 hitLoc = result.getLocation();
+            applyAreaDamage(hitLoc, null);
+            serverLevel.sendParticles(HIT_BURST, hitLoc.x, hitLoc.y, hitLoc.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+            serverLevel.sendParticles(HIT_BURST_ORANGE, hitLoc.x, hitLoc.y, hitLoc.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+            this.discard();
         }
     }
 

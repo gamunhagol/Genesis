@@ -49,18 +49,23 @@ public class DimensionalStarEntity extends AbstractStarAnomaly {
         this.pullPeakProgress = 400.0F / 600.0F;
     }
 
+    public int getLifeTicks() {
+        return this.lifeTicks;
+    }
+
     @Override
     @OnlyIn(Dist.CLIENT)
     protected void spawnIdleParticles() {
         super.spawnIdleParticles();
 
+        double centerY = this.getY() + this.getBbHeight() * 0.5D;
         Vec3 jitter = Vec3.ZERO;
 
         if (this.lifeTicks < PHASE_1_END) {
             if (this.boundParticle == null || !this.boundParticle.isAlive()) {
                 this.boundParticle = Minecraft.getInstance().particleEngine.createParticle(
                         GenesisParticles.BLUE_STAR.get(),
-                        this.getX(), this.getY() + 0.1D, this.getZ(),
+                        this.getX(), centerY, this.getZ(),
                         0.0D, 0.0D, 0.0D
                 );
 
@@ -84,7 +89,7 @@ public class DimensionalStarEntity extends AbstractStarAnomaly {
             if (this.boundParticle == null || !this.boundParticle.isAlive()) {
                 this.boundParticle = Minecraft.getInstance().particleEngine.createParticle(
                         GenesisParticles.DIMENSION_STAR.get(),
-                        this.getX(), this.getY() + 0.1D, this.getZ(),
+                        this.getX(), centerY, this.getZ(),
                         0.0D, 0.0D, 0.0D
                 );
 
@@ -104,48 +109,22 @@ public class DimensionalStarEntity extends AbstractStarAnomaly {
                 jitter = calculatePhaseJitter(p2Progress, 0.20F, 0.85F, 0.15D, 0.45D);
             }
 
-            if (this.lifeTicks >= 300) {
-                spawnMagicLightningParticles();
-            }
-
             if (this.lifeTicks >= 400) {
-                spawnNearPortalParticles();
+                spawnNearPortalParticles(centerY);
             }
         }
 
         if (this.boundParticle != null && this.boundParticle.isAlive()) {
             this.boundParticle.setPos(
                     this.getX() + jitter.x,
-                    this.getY() + 0.1D + jitter.y,
+                    centerY + jitter.y,
                     this.getZ() + jitter.z
             );
         }
     }
 
     @OnlyIn(Dist.CLIENT)
-    private void spawnMagicLightningParticles() {
-        if (this.random.nextFloat() < 0.21F) {
-            double ox = (this.random.nextDouble() - 0.5D) * 2.4D;
-            double oy = (this.random.nextDouble() - 0.5D) * 2.4D + 0.1D;
-            double oz = (this.random.nextDouble() - 0.5D) * 2.4D;
-
-            Particle lightningParticle = Minecraft.getInstance().particleEngine.createParticle(
-                    GenesisParticles.MAGIC_LIGHTNING.get(),
-                    this.getX() + ox,
-                    this.getY() + oy,
-                    this.getZ() + oz,
-                    0.0D, 0.0D, 0.0D
-            );
-
-            if (lightningParticle != null) {
-                float lightningScale = 2.5F + (this.random.nextFloat() * 2.0F);
-                lightningParticle.scale(lightningScale);
-            }
-        }
-    }
-
-    @OnlyIn(Dist.CLIENT)
-    private void spawnNearPortalParticles() {
+    private void spawnNearPortalParticles(double centerY) {
         int count = 2;
         for (int i = 0; i < count; i++) {
             double theta = this.random.nextDouble() * 2.0D * Math.PI;
@@ -153,13 +132,13 @@ public class DimensionalStarEntity extends AbstractStarAnomaly {
             double dist = 1.5D + (this.random.nextDouble() * 1.0D);
 
             double ox = dist * Math.sin(phi) * Math.cos(theta);
-            double oy = dist * Math.cos(phi) + 0.1D;
+            double oy = dist * Math.cos(phi);
             double oz = dist * Math.sin(phi) * Math.sin(theta);
 
             this.level().addParticle(
                     ParticleTypes.PORTAL,
                     this.getX() + ox,
-                    this.getY() + oy,
+                    centerY + oy,
                     this.getZ() + oz,
                     -ox,
                     -oy,

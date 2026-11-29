@@ -1,6 +1,8 @@
 package com.gamunhagol.genesismod.init;
 
+import com.gamunhagol.genesismod.client.particle.LightningBoltParticleOptions;
 import com.gamunhagol.genesismod.main.GenesisMod;
+import com.mojang.serialization.Codec;
 import net.minecraft.core.particles.ParticleType;
 import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -30,8 +32,14 @@ public class GenesisParticles {
     public static final RegistryObject<SimpleParticleType> DIMENSION_STAR =
             PARTICLE_TYPES.register("dimension_star", () -> new SimpleParticleType(false));
 
-    public static final RegistryObject<SimpleParticleType> MAGIC_LIGHTNING =
-            PARTICLE_TYPES.register("magic_lightning", () -> new SimpleParticleType(false));
+
+    public static final RegistryObject<ParticleType<LightningBoltParticleOptions>> LIGHTNING_BOLT =
+            PARTICLE_TYPES.register("lightning_bolt", () -> new ParticleType<>(true, LightningBoltParticleOptions.DESERIALIZER) {
+                @Override
+                public Codec<LightningBoltParticleOptions> codec() {
+                    return LightningBoltParticleOptions.CODEC;
+                }
+            });
 
     public static final RegistryObject<SimpleParticleType> DIVINE_LIGHT =
             PARTICLE_TYPES.register("divine_light", () -> new SimpleParticleType(false));

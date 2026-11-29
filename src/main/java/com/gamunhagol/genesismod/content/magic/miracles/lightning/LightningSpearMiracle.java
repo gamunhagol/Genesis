@@ -2,6 +2,7 @@ package com.gamunhagol.genesismod.content.magic.miracles.lightning;
 
 import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
+import com.gamunhagol.genesismod.client.particle.LightningBoltParticleOptions;
 import com.gamunhagol.genesismod.content.magic.MiracleElement;
 import com.gamunhagol.genesismod.content.magic.MiracleSpell;
 import com.gamunhagol.genesismod.world.capability.projectile.ProjectileStatsProvider;
@@ -18,6 +19,9 @@ import java.util.UUID;
 
 public class LightningSpearMiracle extends MiracleSpell {
     private static final String CHARGING_SPEAR_UUID_KEY = "GenesisChargingSpearUUID";
+
+    private static final LightningBoltParticleOptions SPAWN_SPARK =
+            LightningBoltParticleOptions.of(1.0F, 0.96F, 0.82F, 1.0F, 0.85F, 0.12F, 0.45F, 8);
 
     public LightningSpearMiracle() {
         super("lightning_spear");
@@ -78,6 +82,8 @@ public class LightningSpearMiracle extends MiracleSpell {
         LightningSpearEntity spear = getChargingSpear(serverLevel, caster);
 
         if (spear == null || !spear.isAlive() || !spear.isCharging()) {
+            serverLevel.sendParticles(SPAWN_SPARK, holdPos.x, holdPos.y + 0.25D, holdPos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+
             spear = new LightningSpearEntity(level, caster, DamageSnapshot.EMPTY, Vec3.ZERO);
             spear.setCharging(true);
             spear.setPos(holdPos.x, holdPos.y, holdPos.z);
@@ -118,6 +124,8 @@ public class LightningSpearMiracle extends MiracleSpell {
             spear.setChargeRatio(ratio);
             spear.releaseSpear(snapshot, look);
         } else {
+            serverLevel.sendParticles(SPAWN_SPARK, releasePos.x, releasePos.y + 0.25D, releasePos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+
             LightningSpearEntity newSpear = new LightningSpearEntity(level, caster, snapshot, look);
             newSpear.setPos(releasePos.x, releasePos.y, releasePos.z);
             newSpear.setChargeRatio(ratio);

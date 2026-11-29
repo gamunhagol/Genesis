@@ -1,6 +1,7 @@
 package com.gamunhagol.genesismod.world.entity.projectile.miracles.child;
 
 import com.gamunhagol.genesismod.api.DamageSnapshot;
+import com.gamunhagol.genesismod.client.particle.LightningBoltParticleOptions;
 import com.gamunhagol.genesismod.world.capability.projectile.ProjectileStatsProvider;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities;
 import com.gamunhagol.genesismod.world.entity.projectile.magic.MagicEntity;
@@ -14,7 +15,6 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.ItemSupplier;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
@@ -28,6 +28,9 @@ import java.util.List;
 
 public class ValaArrowEntity extends MagicEntity implements ItemSupplier {
     private static final double AOE_RADIUS = 2.5D;
+
+    private static final LightningBoltParticleOptions HIT_BURST =
+            LightningBoltParticleOptions.of(1.0F, 0.88F, 0.65F, 1.0F, 0.52F, 0.06F, 2.6F, 12);
 
     public ValaArrowEntity(EntityType<? extends ValaArrowEntity> entityType, Level level) {
         super(entityType, level);
@@ -102,7 +105,7 @@ public class ValaArrowEntity extends MagicEntity implements ItemSupplier {
             target.hurt(source, 1.0F);
 
             triggerImpactEffects(result.getLocation(), target);
-            this.triggerHit(result.getLocation());
+            this.discard();
         }
     }
 
@@ -112,13 +115,15 @@ public class ValaArrowEntity extends MagicEntity implements ItemSupplier {
         super.onHitBlock(result);
         if (!this.level().isClientSide) {
             triggerImpactEffects(result.getLocation(), null);
-            this.triggerHit(result.getLocation());
+            this.discard();
         }
     }
 
     private void triggerImpactEffects(Vec3 hitPos, Entity directTarget) {
         if (!(this.level() instanceof ServerLevel serverLevel)) return;
         Entity owner = this.getOwner();
+
+        serverLevel.sendParticles(HIT_BURST, hitPos.x, hitPos.y, hitPos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
 
         LightningBolt bolt = EntityType.LIGHTNING_BOLT.create(serverLevel);
         if (bolt != null) {

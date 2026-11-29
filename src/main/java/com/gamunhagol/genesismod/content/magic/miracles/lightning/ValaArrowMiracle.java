@@ -2,6 +2,7 @@ package com.gamunhagol.genesismod.content.magic.miracles.lightning;
 
 import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
+import com.gamunhagol.genesismod.client.particle.LightningBoltParticleOptions;
 import com.gamunhagol.genesismod.content.magic.MiracleElement;
 import com.gamunhagol.genesismod.content.magic.MiracleSpell;
 import com.gamunhagol.genesismod.world.capability.projectile.ProjectileStatsProvider;
@@ -18,6 +19,9 @@ import java.util.UUID;
 
 public class ValaArrowMiracle extends MiracleSpell {
     private static final String CHARGING_VALA_ARROW_UUID_KEY = "GenesisChargingValaArrowUUID";
+
+    private static final LightningBoltParticleOptions SPAWN_SPARK =
+            LightningBoltParticleOptions.of(1.0F, 0.88F, 0.65F, 1.0F, 0.52F, 0.06F, 1.1F, 9);
 
     public ValaArrowMiracle() {
         super("vala_arrow");
@@ -80,6 +84,8 @@ public class ValaArrowMiracle extends MiracleSpell {
         ValaArrowEntity arrow = getChargingArrow(serverLevel, caster);
 
         if (arrow == null || !arrow.isAlive() || !arrow.isCharging()) {
+            serverLevel.sendParticles(SPAWN_SPARK, holdPos.x, holdPos.y + 0.25D, holdPos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+
             arrow = new ValaArrowEntity(level, caster, DamageSnapshot.EMPTY, Vec3.ZERO);
             arrow.setCharging(true);
             arrow.setPos(holdPos.x, holdPos.y, holdPos.z);
@@ -139,6 +145,8 @@ public class ValaArrowMiracle extends MiracleSpell {
             arrow.setChargeRatio(ratio);
             arrow.releaseArrow(snapshot, motion);
         } else {
+            serverLevel.sendParticles(SPAWN_SPARK, releasePos.x, releasePos.y + 0.25D, releasePos.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+
             ValaArrowEntity newArrow = new ValaArrowEntity(level, caster, snapshot, motion);
             newArrow.setPos(releasePos.x, releasePos.y, releasePos.z);
             newArrow.setChargeRatio(ratio);
