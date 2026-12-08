@@ -7,7 +7,7 @@ import com.gamunhagol.genesismod.stats.WeaponRequirementHelper;
 import com.gamunhagol.genesismod.world.effect.GenesisEffects;
 import com.gamunhagol.genesismod.world.entity.base.ISummonable;
 import com.gamunhagol.genesismod.world.entity.projectile.magic.AbstractMagicDomainEntity;
-import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.damagesource.CombatRules;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
@@ -85,7 +85,7 @@ public class GenesisDamageCalculator {
         }
 
         float elementalTotal = calculateElementalDamageAndApplyEffects(target, caster, snapshot, magicMultiplier, summonMultiplier);
-        float physicalTotal = snapshot.physical() * summonMultiplier;
+        float physicalTotal = calculatePhysicalDamage(target, snapshot.physical() * summonMultiplier);
         float grandTotal = physicalTotal + elementalTotal;
 
         if (grandTotal > 0) {
@@ -93,6 +93,23 @@ public class GenesisDamageCalculator {
         }
 
         target.getPersistentData().remove("GenesisSkipSnapshot");
+    }
+
+    private static float calculatePhysicalDamage(LivingEntity target, float damage) {
+        if (damage <= 0) return 0;
+
+        float armor = (float) target.getArmorValue();
+        float toughness = (float) target.getAttributeValue(Attributes.ARMOR_TOUGHNESS);
+
+        float result = CombatRules.getDamageAfterAbsorb(damage, armor, toughness);
+
+        if (armor > 20.0f) {
+            float alpha = armor - 20.0f;
+            float extraReductionMult = Math.max(0.25f, 1.0f - (alpha / (alpha + 100.0f)));
+            result *= extraReductionMult;
+        }
+
+        return result;
     }
 
     private static float calculateMagicDamage(LivingEntity target, float damage) {
@@ -179,7 +196,9 @@ public class GenesisDamageCalculator {
         if (maxHealthAttr.getBaseValue() + newReductionValue < 1.0D) newReductionValue = -maxHealthAttr.getBaseValue() + 1.0D;
 
         maxHealthAttr.addPermanentModifier(new AttributeModifier(DESTRUCTION_HP_MOD_UUID, "Destruction Max HP Reduction", newReductionValue, AttributeModifier.Operation.ADDITION));
-        if (entity instanceof ServerPlayer sp) sp.getHealth();
+        if (entity.getHealth() > entity.getMaxHealth()) {
+            entity.setHealth(entity.getMaxHealth());
+        }
         entity.getPersistentData().putLong("GenesisDestructionEndTick", entity.level().getGameTime() + 144000L);
     }
 
@@ -209,7 +228,7 @@ public class GenesisDamageCalculator {
         }
 
         float elementalTotal = calculateElementalDamageAndApplyEffects(target, caster, snapshot, magicMultiplier, summonMultiplier);
-        float physicalTotal = snapshot.physical() * summonMultiplier;
+        float physicalTotal = calculatePhysicalDamage(target, snapshot.physical() * summonMultiplier);
         float grandTotal = physicalTotal + elementalTotal;
 
         if (grandTotal > 0) {

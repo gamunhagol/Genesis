@@ -23,7 +23,7 @@ public class WardenSonicBoomSpell extends MagicSpell {
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {
-        return Map.of(StatType.INTELLIGENCE, 20);
+        return Map.of(StatType.INTELLIGENCE, 28);
     }
 
     @Override

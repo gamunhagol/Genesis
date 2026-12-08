@@ -51,8 +51,8 @@ public class WindAnimusMiracle extends MiracleSpell {
 
     @Override
     protected DamageSnapshot calculateSpellSnapshot(LivingEntity caster, DamageSnapshot catalyst) {
-        float basePhysical = 5.0f;
-        float finalPhysical = (basePhysical + (catalyst.holy() * 0.35f)) * getDedicationMultiplier(caster);
+        float basePhysical = 6.0f;
+        float finalPhysical = (basePhysical + (catalyst.holy() * 0.5f)) * getDedicationMultiplier(caster);
         return new DamageSnapshot(finalPhysical, 0, 0, 0, 0, 0, 0);
     }
 

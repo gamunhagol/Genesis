@@ -40,11 +40,6 @@ public class FallingStarSeaSpell extends MagicSpell {
     }
 
     @Override
-    public boolean canCast(LivingEntity caster) {
-        return true;
-    }
-
-    @Override
     protected DamageSnapshot calculateSpellSnapshot(LivingEntity caster, DamageSnapshot catalyst) {
         float baseMagic = 4.5F;
         float finalMagic = baseMagic + (catalyst != null ? catalyst.magic() * 0.45F : 0.0F);

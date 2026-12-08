@@ -36,6 +36,19 @@ import net.minecraftforge.fml.common.Mod;
 @Mod.EventBusSubscriber(modid = GenesisMod.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class GenesisCombatEvents {
 
+    private static float getEnchantBonus(ItemStack weapon, LivingEntity target) {
+        float enchantBonus = EnchantmentHelper.getDamageBonus(weapon, target.getMobType());
+
+        if (weapon.getItem() instanceof TridentItem) {
+            int impalingLevel = EnchantmentHelper.getItemEnchantmentLevel(Enchantments.IMPALING, weapon);
+            if (impalingLevel > 0 && target.getMobType() == MobType.WATER) {
+                enchantBonus += (impalingLevel * 2.5f);
+            }
+        }
+
+        return enchantBonus;
+    }
+
     private static DamageSnapshot getSnapshot(Entity attackerEntity, Entity sourceEntity, LivingEntity target) {
         if (target.getPersistentData().contains("GenesisSkipSnapshot")) return null;
 
@@ -57,15 +70,7 @@ public class GenesisCombatEvents {
                     return null;
                 }
 
-                float enchantBonus = EnchantmentHelper.getDamageBonus(weapon, target.getMobType());
-
-                if (weapon.getItem() instanceof TridentItem) {
-                    int impalingLevel = EnchantmentHelper.getItemEnchantmentLevel(Enchantments.IMPALING, weapon);
-                    if (impalingLevel > 0 && target.getMobType() == MobType.WATER) {
-                        enchantBonus += (impalingLevel * 2.5f);
-                    }
-                }
-
+                float enchantBonus = getEnchantBonus(weapon, target);
                 snapshot = WeaponRequirementHelper.calculateTotalDamage(player, weapon, enchantBonus);
             }
         }
@@ -73,19 +78,35 @@ public class GenesisCombatEvents {
         return snapshot;
     }
 
-    @SubscribeEvent
+    @SubscribeEvent(priority = EventPriority.LOW)
     public static void onLivingHurt(LivingHurtEvent event) {
         if (event.getSource().is(DamageTypes.SONIC_BOOM)) return;
 
         LivingEntity target = event.getEntity();
+        target.getPersistentData().remove("GenesisAttackMultiplier");
+
         Entity attackerEntity = event.getSource().getEntity();
         Entity sourceEntity = event.getSource().getDirectEntity();
 
         DamageSnapshot snapshot = getSnapshot(attackerEntity, sourceEntity, target);
 
         if (snapshot != null && !snapshot.isEmpty()) {
+            float attackMultiplier = 1.0f;
+
+            if (attackerEntity instanceof Player player && sourceEntity == attackerEntity) {
+                ItemStack weapon = player.getMainHandItem();
+                float enchantBonus = getEnchantBonus(weapon, target);
+                float baseExpected = (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE) + enchantBonus;
+
+                if (baseExpected > 0.001f) {
+                    attackMultiplier = event.getAmount() / baseExpected;
+                }
+            }
+
+            target.getPersistentData().putFloat("GenesisAttackMultiplier", attackMultiplier);
+
             if (snapshot.physical() > 0) {
-                event.setAmount(snapshot.physical());
+                event.setAmount(snapshot.physical() * attackMultiplier);
             }
         }
         else if (attackerEntity instanceof Player player && !event.getSource().isIndirect()) {
@@ -99,6 +120,8 @@ public class GenesisCombatEvents {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onLivingHurtArmor(LivingHurtEvent event) {
         LivingEntity target = event.getEntity();
+        if (target.getPersistentData().contains("GenesisSkipSnapshot")) return;
+
         double totalArmor = target.getAttributeValue(Attributes.ARMOR);
 
         if (totalArmor > 20.0) {
@@ -118,11 +141,26 @@ public class GenesisCombatEvents {
         Entity sourceEntity = event.getSource().getDirectEntity();
         Entity attackerEntity = event.getSource().getEntity();
 
+        float attackMultiplier = 1.0f;
+        if (target.getPersistentData().contains("GenesisAttackMultiplier")) {
+            attackMultiplier = target.getPersistentData().getFloat("GenesisAttackMultiplier");
+            target.getPersistentData().remove("GenesisAttackMultiplier");
+        }
+
         float finalDamage = event.getAmount();
 
         DamageSnapshot snapshot = getSnapshot(attackerEntity, sourceEntity, target);
 
         if (snapshot != null && !snapshot.isEmpty() && attackerEntity instanceof LivingEntity caster) {
+            DamageSnapshot scaledSnapshot = new DamageSnapshot(
+                    snapshot.physical() * attackMultiplier,
+                    snapshot.magic() * attackMultiplier,
+                    snapshot.fire() * attackMultiplier,
+                    snapshot.lightning() * attackMultiplier,
+                    snapshot.frost() * attackMultiplier,
+                    snapshot.holy() * attackMultiplier,
+                    snapshot.destruction() * attackMultiplier
+            );
 
             float magicMultiplier = AbstractMagicDomainEntity.getMultiplierAt(caster);
             if (caster.getPersistentData().contains("GenesisStarSeaBuffEndTick")) {
@@ -145,7 +183,7 @@ public class GenesisCombatEvents {
                 }
             }
 
-            float elementalDmg = GenesisDamageCalculator.calculateElementalDamageAndApplyEffects(target, caster, snapshot, magicMultiplier, summonMultiplier);
+            float elementalDmg = GenesisDamageCalculator.calculateElementalDamageAndApplyEffects(target, caster, scaledSnapshot, magicMultiplier, summonMultiplier);
             finalDamage += elementalDmg;
 
         } else {
