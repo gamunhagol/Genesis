@@ -48,9 +48,9 @@ public class GenesisBlocks {
     public static final RegistryObject<Block> FUSION_STONE_BLOCK = register("fusion_stone_block",
             () -> new DropExperienceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(15.0F, 1500.0F)
                     .lightLevel(state -> 5)));
-    public static final RegistryObject<Block> EYE_OF_THE_SEA = register("eye_of_the_sea",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.SEA_LANTERN).strength(3.0F, 400.0F)
-                    .sound(SoundType.SLIME_BLOCK).lightLevel(state -> 7)));
+    public static final RegistryObject<Block> ABYSSAL_BUBBLE = register("abyssal_bubble",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.SEA_LANTERN)
+                    .strength(3.0F, 400.0F).sound(SoundType.SLIME_BLOCK).lightLevel(state -> 7).noOcclusion()));
 
     public static final RegistryObject<Block> GIANT_STONE = register("giant_stone",
             () -> new DropExperienceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(15.0F, 15000.0F)));

@@ -66,7 +66,7 @@ public abstract class ConduitBlockEntityMixin {
                     }
                     mutablePos.set(center.getX() + x, center.getY() + y, center.getZ() + z);
                     BlockState targetState = level.getBlockState(mutablePos);
-                    if (targetState.is(GenesisBlocks.EYE_OF_THE_SEA.get()) && genesis$isSubmerged(level, mutablePos)) {
+                    if (targetState.is(GenesisBlocks.ABYSSAL_BUBBLE.get()) && genesis$isSubmerged(level, mutablePos)) {
                         count++;
                         if (count >= 10) {
                             return 10;

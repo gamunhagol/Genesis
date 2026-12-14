@@ -25,7 +25,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
                 ,GenesisBlocks.PYULITELA_ORE.get()
                 ,GenesisBlocks.PYULITELA_BLOCK.get()
                 ,GenesisBlocks.FUSION_STONE_BLOCK.get()
-                ,GenesisBlocks.EYE_OF_THE_SEA.get()
+                ,GenesisBlocks.ABYSSAL_BUBBLE.get()
                         ,GenesisBlocks.ELVENIA_BLOCK.get()
                         ,GenesisBlocks.AMETHYST_APPLE_BLOCK.get()
                         ,GenesisBlocks.GIANT_STONE.get()
@@ -90,7 +90,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
                         ,GenesisBlocks.ANCIENT_DRAGON_ROCK.get()
                         ,GenesisBlocks.ACTIVATED_GIANT_STONE.get()
                         ,GenesisBlocks.FUSION_STONE_BLOCK.get()
-                        ,GenesisBlocks.EYE_OF_THE_SEA.get()
+                        ,GenesisBlocks.ABYSSAL_BUBBLE.get()
                         ,GenesisBlocks.EYE_OF_THE_EARTH.get());
 
         this.tag(BlockTags.NEEDS_IRON_TOOL)

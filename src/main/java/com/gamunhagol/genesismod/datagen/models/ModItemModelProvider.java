@@ -472,6 +472,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         withExistingParent("hardened_glass", modLoc("block/hardened_glass"));
         withExistingParent("hardened_red_glass", modLoc("block/hardened_red_glass"));
         withExistingParent("eye_of_the_earth", modLoc("block/eye_of_the_earth"));
+        withExistingParent("abyssal_bubble", modLoc("block/abyssal_bubble"));
 
         this.withExistingParent("faded_chest", modLoc("block/faded_chest_closed"));
 

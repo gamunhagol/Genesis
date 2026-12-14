@@ -36,7 +36,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(GenesisBlocks.PYULITELA_ORE);
         blockWithItem(GenesisBlocks.PYULITELA_BLOCK);
         blockWithItem(GenesisBlocks.FUSION_STONE_BLOCK);
-        blockWithItem(GenesisBlocks.EYE_OF_THE_SEA);
 
         blockWithItem(GenesisBlocks.GIANT_STONE);
         blockWithItem(GenesisBlocks.ACTIVATED_GIANT_STONE);
@@ -74,6 +73,8 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
         horizontalBlock(GenesisBlocks.EYE_OF_THE_EARTH.get(),
                 models().getExistingFile(modLoc("block/eye_of_the_earth")));
+        simpleBlock(GenesisBlocks.ABYSSAL_BUBBLE.get(),
+                models().getExistingFile(modLoc("block/abyssal_bubble")));
 
         blockWithItem(GenesisBlocks.FADED_STONE);
         blockWithItem(GenesisBlocks.FADED_BRICK);

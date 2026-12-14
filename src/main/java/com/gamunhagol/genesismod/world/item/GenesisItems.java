@@ -53,8 +53,8 @@ public class GenesisItems {
 
     public static final RegistryObject<BlockItem> FUSION_STONE_BLOCK = ITEMS.register("fusion_stone_block",
             () -> new BlockItem(GenesisBlocks.FUSION_STONE_BLOCK.get(), new Item.Properties()));
-    public static final RegistryObject<BlockItem> EYE_OF_THE_SEA = ITEMS.register("eye_of_the_sea",
-            () -> new BlockItem(GenesisBlocks.EYE_OF_THE_SEA.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> ABYSSAL_BUBBLE = ITEMS.register("abyssal_bubble",
+            () -> new BlockItem(GenesisBlocks.ABYSSAL_BUBBLE.get(), new Item.Properties()));
 
     public static final RegistryObject<BlockItem> GIANT_STONE = ITEMS.register("giant_stone",
             () -> new BlockItem(GenesisBlocks.GIANT_STONE.get(), new Item.Properties()));
