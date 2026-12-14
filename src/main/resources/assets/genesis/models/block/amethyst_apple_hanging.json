@@ -1,32 +1,34 @@
 {
-	"texture_size": [32, 32],
+	"parent": "minecraft:block/block",
 	"textures": {
-		"0": "genesis:block/amethyst_apple_block",
-		"particle": "genesis:block/amethyst_apple_block"
+		"all": "minecraft:block/amethyst_block",
+		"particle": "minecraft:block/amethyst_block"
 	},
 	"elements": [
 		{
+			"name": "apple_body",
 			"from": [5, 9, 5],
 			"to": [11, 15, 11],
 			"faces": {
-				"north": {"uv": [0, 0, 3, 3], "texture": "#0"},
-				"east": {"uv": [0, 3, 3, 6], "texture": "#0"},
-				"south": {"uv": [3, 0, 6, 3], "texture": "#0"},
-				"west": {"uv": [3, 3, 6, 6], "texture": "#0"},
-				"up": {"uv": [0, 6, 3, 9], "texture": "#0"},
-				"down": {"uv": [6, 0, 9, 3], "texture": "#0"}
+				"north": {"texture": "#all"},
+				"east":  {"texture": "#all"},
+				"south": {"texture": "#all"},
+				"west":  {"texture": "#all"},
+				"up":    {"texture": "#all"},
+				"down":  {"texture": "#all"}
 			}
 		},
 		{
+			"name": "stem",
 			"from": [7.5, 15, 7.5],
 			"to": [8.5, 16, 8.5],
 			"faces": {
-				"north": {"uv": [0, 0, 1, 1], "texture": "#0"},
-				"east": {"uv": [0, 0, 1, 1], "texture": "#0"},
-				"south": {"uv": [0, 0, 1, 1], "texture": "#0"},
-				"west": {"uv": [0, 0, 1, 1], "texture": "#0"},
-				"up": {"uv": [0, 0, 1, 1], "texture": "#0"},
-				"down": {"uv": [0, 0, 1, 1], "texture": "#0"}
+				"north": {"texture": "#all"},
+				"east":  {"texture": "#all"},
+				"south": {"texture": "#all"},
+				"west":  {"texture": "#all"},
+				"up":    {"texture": "#all"},
+				"down":  {"texture": "#all"}
 			}
 		}
 	]

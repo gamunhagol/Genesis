@@ -173,7 +173,7 @@ public class GenesisBlocks {
 
     public static final RegistryObject<Block> EYE_OF_THE_EARTH = register("eye_of_the_earth",
             () -> new LandEyeBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).requiresCorrectToolForDrops().strength(3.0F, 1000.0F)
-                    .sound(SoundType.AMETHYST).noCollission()));
+                    .sound(SoundType.AMETHYST).noCollission().noOcclusion()));
 
     //misc
     public static final RegistryObject<Block> PRECIPITATE = register("precipitate",

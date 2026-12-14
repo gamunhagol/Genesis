@@ -112,10 +112,8 @@ public class ModBlockStateProvider extends BlockStateProvider {
                             .build();
                 });
 
-        simpleBlock(GenesisBlocks.AMETHYST_STATUE.get(),
-                models().getBuilder("amethyst_statue")
-                        .parent(new ModelFile.UncheckedModelFile(mcLoc("builtin/entity")))
-                        .texture("particle", modLoc("block/amethyst_statue")));
+        horizontalBlock(GenesisBlocks.AMETHYST_STATUE.get(),
+                models().getExistingFile(modLoc("block/amethyst_statue")));
 
         simpleBlock(GenesisBlocks.AMETHYST_HEART.get(),
                 models().getBuilder("amethyst_heart")
