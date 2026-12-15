@@ -514,7 +514,7 @@
   "item.genesis.scale_fossil": "비늘 화석",
   "item.genesis.scale_fossil_clump": "비늘 덩어리 화석",
   "item.genesis.ancient_dragon_scale": "고룡의 비늘",
-  "item.genesis.dragon_king_scale": "용왕의 비늘",
+  "item.genesis.engraved_scale": "각인된 비늘",
 
   "item.genesis.shard_of_the_mountain": "산의 조각",
   "item.genesis.fragment_of_the_mountain": "산의 파편",
@@ -899,11 +899,11 @@
 
   "tooltip.genesis.scale_fossil_shard.info": "과거, 원시 야수들이 있었다.\n(1~5강 재료)",
   "tooltip.genesis.scale_fossil.info": "그들의 비늘은 재액을 막고 삼켰다.\n(6~10강 재료)",
-  "tooltip.genesis.scale_fossil_clump.info": "흐르는 피의 본능에 따라 살았다..\n(11~15강 재료)",
+  "tooltip.genesis.scale_fossil_clump.info": "흐르는 피의 본능에 따라 살았다.\n(11~15강 재료)",
   "tooltip.genesis.weathered_ancient_dragon_rock.info": "그들의 정점에 고룡이 있었다.\n(16~20강 재료)",
   "tooltip.genesis.ancient_dragon_rock.info": "그들은 재액이자, 재액을 벌하는 존재였다.\n(21~22강 재료)",
   "tooltip.genesis.ancient_dragon_scale.info": "허나 세상에 그들만이 있지 않았고.\n(23~24강 재료)",
-  "tooltip.genesis.dragon_king_scale.info": "왕좌는 영원히 공석이 되었다.\n(25강 재료)",
+  "tooltip.genesis.engraved_scale.info": "모든것이 영원히 변하였다.\n(25강 재료)",
 
   "tooltip.genesis.shard_of_the_mountain.info": "세상의 중심에는 빛나는 산이 있었다.\n(1~3강 재료)",
   "tooltip.genesis.fragment_of_the_mountain.info": "영원을 상징하던 산이 있었다.\n(4~6강 재료)",

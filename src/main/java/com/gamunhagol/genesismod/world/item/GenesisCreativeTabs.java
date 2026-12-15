@@ -367,7 +367,7 @@ public class GenesisCreativeTabs {
                 output.accept(GenesisItems.WEATHERED_ANCIENT_DRAGON_ROCK.get());
                 output.accept(GenesisItems.ANCIENT_DRAGON_ROCK.get());
                 output.accept(GenesisItems.ANCIENT_DRAGON_SCALE.get());
-                output.accept(GenesisItems.DRAGON_KING_SCALE.get());
+                output.accept(GenesisItems.ENGRAVED_SCALE.get());
 
                 output.accept(GenesisItems.SHARD_OF_THE_MOUNTAIN.get());
                 output.accept(GenesisItems.FRAGMENT_OF_THE_MOUNTAIN.get());

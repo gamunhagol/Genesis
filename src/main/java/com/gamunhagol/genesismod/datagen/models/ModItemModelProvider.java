@@ -357,7 +357,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(GenesisItems.SCALE_FOSSIL);
         simpleItem(GenesisItems.SCALE_FOSSIL_CLUMP);
         simpleItem(GenesisItems.ANCIENT_DRAGON_SCALE);
-        simpleItem(GenesisItems.DRAGON_KING_SCALE);
+        simpleItem(GenesisItems.ENGRAVED_SCALE);
 
         simpleItem(GenesisItems.SHARD_OF_THE_MOUNTAIN);
         simpleItem(GenesisItems.FRAGMENT_OF_THE_MOUNTAIN);

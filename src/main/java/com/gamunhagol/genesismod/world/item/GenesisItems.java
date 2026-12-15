@@ -1072,7 +1072,7 @@ public class GenesisItems {
     public static final RegistryObject<Item> SCALE_FOSSIL = ITEMS.register("scale_fossil", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> SCALE_FOSSIL_CLUMP = ITEMS.register("scale_fossil_clump", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ANCIENT_DRAGON_SCALE = ITEMS.register("ancient_dragon_scale", () -> new Item(new Item.Properties().fireResistant().rarity(Rarity.RARE)));
-    public static final RegistryObject<Item> DRAGON_KING_SCALE = ITEMS.register("dragon_king_scale", () -> new Item(new Item.Properties().fireResistant().rarity(Rarity.EPIC)));
+    public static final RegistryObject<Item> ENGRAVED_SCALE = ITEMS.register("engraved_scale", () -> new Item(new Item.Properties().fireResistant().rarity(Rarity.EPIC)));
 
     public static final RegistryObject<Item> SHARD_OF_THE_MOUNTAIN = ITEMS.register("shard_of_the_mountain", () -> new Item(new Item.Properties().fireResistant()));
     public static final RegistryObject<Item> FRAGMENT_OF_THE_MOUNTAIN = ITEMS.register("fragment_of_the_mountain", () -> new Item(new Item.Properties().fireResistant()));

@@ -56,7 +56,7 @@ public class ClientTooltipHandler {
         register(GenesisItems.WEATHERED_ANCIENT_DRAGON_ROCK.get(), "tooltip.genesis.weathered_ancient_dragon_rock.info");
         register(GenesisItems.ANCIENT_DRAGON_ROCK.get(), "tooltip.genesis.ancient_dragon_rock.info");
         register(GenesisItems.ANCIENT_DRAGON_SCALE.get(), "tooltip.genesis.ancient_dragon_scale.info");
-        register(GenesisItems.DRAGON_KING_SCALE.get(), "tooltip.genesis.dragon_king_scale.info");
+        register(GenesisItems.ENGRAVED_SCALE.get(), "tooltip.genesis.engraved_scale.info");
 
         register(GenesisItems.SHARD_OF_THE_MOUNTAIN.get(), "tooltip.genesis.shard_of_the_mountain.info");
         register(GenesisItems.FRAGMENT_OF_THE_MOUNTAIN.get(), "tooltip.genesis.fragment_of_the_mountain.info");

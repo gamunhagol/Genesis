@@ -514,7 +514,7 @@
   "item.genesis.scale_fossil": "Scale Fossil",
   "item.genesis.scale_fossil_clump": "Scale Fossil Clump",
   "item.genesis.ancient_dragon_scale": "Ancient Dragon Scale",
-  "item.genesis.dragon_king_scale": "Dragon King Scale",
+  "item.genesis.engraved_scale": "Engraved Scale",
 
   "item.genesis.shard_of_the_mountain": "Shard of the Mountain",
   "item.genesis.fragment_of_the_mountain": "Fragment of the Mountain",
@@ -901,7 +901,7 @@
   "tooltip.genesis.weathered_ancient_dragon_rock.info": "At their pinnacle stood the ancient dragons.\n(Material for Levels 16–20)",
   "tooltip.genesis.ancient_dragon_rock.info": "They were calamity itself, and the punishers of it.\n(Material for Levels 21–22)",
   "tooltip.genesis.ancient_dragon_scale.info": "Yet they were not the only ones in this world.\n(Material for Levels 23–24)",
-  "tooltip.genesis.dragon_king_scale.info": "The throne became forever vacant.\n(Material for Levels 25)",
+  "tooltip.genesis.engraved_scale.info": "Everything changed forever.\n(Material for Levels 25)",
 
   "tooltip.genesis.shard_of_the_mountain.info": "At the center of the world, there was a radiant mountain.\n(Material for Levels 1–3)",
   "tooltip.genesis.fragment_of_the_mountain.info": "There was a mountain that symbolized eternity.\n(Material for Levels 4–6)",

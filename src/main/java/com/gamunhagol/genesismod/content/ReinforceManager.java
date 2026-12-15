@@ -13,7 +13,7 @@ public class ReinforceManager {
         if (nextLevel <= 20) return GenesisItems.WEATHERED_ANCIENT_DRAGON_ROCK.get();         // 16~20
         if (nextLevel <= 22) return GenesisItems.ANCIENT_DRAGON_ROCK.get(); // 21~22
         if (nextLevel <= 24) return GenesisItems.ANCIENT_DRAGON_SCALE.get();     // 23~24
-        if (nextLevel == 25) return GenesisItems.DRAGON_KING_SCALE.get();         // 25
+        if (nextLevel == 25) return GenesisItems.ENGRAVED_SCALE.get();         // 25
         return null;
     }
 
