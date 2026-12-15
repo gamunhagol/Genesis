@@ -1,6 +1,3 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "genesis:item/red_eye_small"
-  }
+  "parent": "genesis:block/red_eye_small"
 }
