@@ -67,7 +67,14 @@ public class ModBlockStateProvider extends BlockStateProvider {
                 models().cubeAll("hardened_red_glass", modLoc("block/hardened_red_glass"))
                         .renderType("translucent")
         );
-        blockWithItem(GenesisBlocks.RED_PEARL_OF_THE_DESERT);
+        simpleBlock(GenesisBlocks.RED_EYE_SMALL.get(),
+                models().getExistingFile(modLoc("block/red_eye_small")));
+        simpleBlock(GenesisBlocks.RED_EYE_MEDIUM.get(),
+                models().getExistingFile(modLoc("block/red_eye_medium")));
+        simpleBlock(GenesisBlocks.RED_EYE_LARGE.get(),
+                models().getExistingFile(modLoc("block/red_eye_large")));
+        simpleBlock(GenesisBlocks.RED_PEARL_OF_THE_DESERT.get(),
+                models().getExistingFile(modLoc("block/red_pearl_of_the_desert")));
 
         blockWithItem(GenesisBlocks.PRECIPITATE);
 

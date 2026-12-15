@@ -167,9 +167,19 @@ public class GenesisBlocks {
     public static final RegistryObject<Block> HARDENED_RED_GLASS = register("hardened_red_glass",
             () -> new GlassBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GRASS).requiresCorrectToolForDrops().strength(5.0F, 12.0F)
                     .sound(SoundType.GLASS).noOcclusion()));
+
+    public static final RegistryObject<Block> RED_EYE_SMALL = register("red_eye_small",
+            () -> new RedEyeBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).requiresCorrectToolForDrops().strength(1.0F, 2.0F)
+                    .sound(SoundType.STONE).noOcclusion().noCollission(), RedEyeBlock.SHAPE_SMALL));
+    public static final RegistryObject<Block> RED_EYE_MEDIUM = register("red_eye_medium",
+            () -> new RedEyeBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).requiresCorrectToolForDrops().strength(2.0F, 4.0F)
+                    .sound(SoundType.STONE).noOcclusion().noCollission(), RedEyeBlock.SHAPE_MEDIUM));
+    public static final RegistryObject<Block> RED_EYE_LARGE = register("red_eye_large",
+            () -> new RedEyeBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).requiresCorrectToolForDrops().strength(4.5F, 10.0F)
+                    .sound(SoundType.STONE).noOcclusion().noCollission(), RedEyeBlock.SHAPE_LARGE));
     public static final RegistryObject<Block> RED_PEARL_OF_THE_DESERT = register("red_pearl_of_the_desert",
-            () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).requiresCorrectToolForDrops().strength(6.0F, 20.0F)
-                    .sound(SoundType.STONE)));
+            () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).requiresCorrectToolForDrops().strength(8.0F, 20.0F)
+                    .sound(SoundType.STONE).noOcclusion()));
 
     public static final RegistryObject<Block> EYE_OF_THE_EARTH = register("eye_of_the_earth",
             () -> new LandEyeBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).requiresCorrectToolForDrops().strength(3.0F, 1000.0F)

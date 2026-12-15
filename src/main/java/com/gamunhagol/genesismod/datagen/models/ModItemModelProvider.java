@@ -320,10 +320,6 @@ public class ModItemModelProvider extends ItemModelProvider {
 
         simpleItem(GenesisItems.METAL_FIBER);
 
-        simpleItem(GenesisItems.RED_EYE_SMALL);
-        simpleItem(GenesisItems.RED_EYE_MEDIUM);
-        simpleItem(GenesisItems.RED_EYE_LARGE);
-
         simpleItem(GenesisItems.HARDENED_GLASS_PIECES);
         simpleItem(GenesisItems.HARDENED_RED_GLASS_PIECES);
         simpleItem(GenesisItems.HARDENED_RED_MASS);
@@ -442,7 +438,7 @@ public class ModItemModelProvider extends ItemModelProvider {
                 .model(new ModelFile.UncheckedModelFile(modLoc("item/divine_grail_empty")))
                 .end()
                 .override()
-                .predicate(new ResourceLocation(GenesisMod.MODID, "fill_level"), 0.1f) // 0.0보다 크면 실행
+                .predicate(new ResourceLocation(GenesisMod.MODID, "fill_level"), 0.1f)
                 .model(new ModelFile.UncheckedModelFile(modLoc("item/divine_grail_near_empty")))
                 .end()
                 .override()
@@ -471,6 +467,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         withExistingParent("mist_vault_1", modLoc("block/mist_vault_1"));
         withExistingParent("hardened_glass", modLoc("block/hardened_glass"));
         withExistingParent("hardened_red_glass", modLoc("block/hardened_red_glass"));
+        withExistingParent("red_pearl_of_the_desert", modLoc("block/red_pearl_of_the_desert"));
+        withExistingParent("red_eye_small", modLoc("block/red_eye_small"));
+        withExistingParent("red_eye_medium", modLoc("block/red_eye_medium"));
+        withExistingParent("red_eye_large", modLoc("block/red_eye_large"));
         withExistingParent("eye_of_the_earth", modLoc("block/eye_of_the_earth"));
         withExistingParent("abyssal_bubble", modLoc("block/abyssal_bubble"));
 

@@ -474,10 +474,6 @@
   "item.genesis.blessed_cloth": "축복받은 천",
   "item.genesis.metal_fiber": "금속 섬유",
 
-  "item.genesis.red_eye_small": "붉은눈 (소)",
-  "item.genesis.red_eye_medium": "붉은눈 (중)",
-  "item.genesis.red_eye_large": "붉은눈 (대)",
-
   "item.genesis.hardened_glass_pieces": "경화된 유리 조각",
   "item.genesis.hardened_red_glass_pieces": "경화된 붉은 유리 조각",
   "item.genesis.hardened_red_mass": "경화된 유리 덩어리",
@@ -700,6 +696,10 @@
 
   "block.genesis.hardened_glass": "경화된 유리",
   "block.genesis.hardened_red_glass": "경화된 붉은 유리",
+
+  "block.genesis.red_eye_small": "붉은눈 (소)",
+  "block.genesis.red_eye_medium": "붉은눈 (중)",
+  "block.genesis.red_eye_large": "붉은눈 (대)",
   "block.genesis.red_pearl_of_the_desert": "사막의 붉은 진주",
 
   "block.genesis.eye_of_the_earth": "땅의 눈",

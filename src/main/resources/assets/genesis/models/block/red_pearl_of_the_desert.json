@@ -1,0 +1,36 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "texture_size": [24, 24],
+  "textures": {
+    "particle": "genesis:block/red_pearl_of_the_desert",
+    "0": "genesis:block/red_pearl_of_the_desert"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"},
+        "east": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"},
+        "south": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"},
+        "west": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"},
+        "up": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"},
+        "down": {"uv": [0, 0, 10.66667, 10.66667], "texture": "#0"}
+      }
+    },
+    {
+      "from": [6, 3, 6],
+      "to": [10, 13, 10],
+      "rotation": {"angle": 0, "axis": "y", "origin": [6, 3, 6]},
+      "faces": {
+        "north": {"uv": [10.66667, 0, 13.33333, 6.66667], "texture": "#0"},
+        "east": {"uv": [10.66667, 0, 13.33333, 6.66667], "texture": "#0"},
+        "south": {"uv": [10.66667, 0, 13.33333, 6.66667], "texture": "#0"},
+        "west": {"uv": [10.66667, 0, 13.33333, 6.66667], "texture": "#0"},
+        "up": {"uv": [10.66667, 0, 13.33333, 2.66667], "texture": "#0"},
+        "down": {"uv": [10.66667, 0, 13.33333, 2.66667], "texture": "#0"}
+      }
+    }
+  ]
+}

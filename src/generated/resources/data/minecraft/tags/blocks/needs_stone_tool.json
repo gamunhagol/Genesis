@@ -1,6 +1,9 @@
 {
   "values": [
     "genesis:giant_stone",
+    "genesis:red_eye_small",
+    "genesis:red_eye_medium",
+    "genesis:red_eye_large",
     "genesis:god_statue_a",
     "genesis:god_statue_b",
     "genesis:god_statue_c",

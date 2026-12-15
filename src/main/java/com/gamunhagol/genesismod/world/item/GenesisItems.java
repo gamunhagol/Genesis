@@ -114,6 +114,13 @@ public class GenesisItems {
             () -> new BlockItem(GenesisBlocks.HARDENED_GLASS.get(), new Item.Properties()));
     public static final RegistryObject<BlockItem> HARDENED_RED_GLASS = ITEMS.register("hardened_red_glass",
             () -> new BlockItem(GenesisBlocks.HARDENED_RED_GLASS.get(), new Item.Properties()));
+
+    public static final RegistryObject<BlockItem> RED_EYE_SMALL = ITEMS.register("red_eye_small",
+            () -> new BlockItem(GenesisBlocks.RED_EYE_SMALL.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> RED_EYE_MEDIUM = ITEMS.register("red_eye_medium",
+            () -> new BlockItem(GenesisBlocks.RED_EYE_MEDIUM.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> RED_EYE_LARGE = ITEMS.register("red_eye_large",
+            () -> new BlockItem(GenesisBlocks.RED_EYE_LARGE.get(), new Item.Properties()));
     public static final RegistryObject<BlockItem> RED_PEARL_OF_THE_DESERT = ITEMS.register("red_pearl_of_the_desert",
             () -> new BlockItem(GenesisBlocks.RED_PEARL_OF_THE_DESERT.get(), new Item.Properties().rarity(Rarity.UNCOMMON)));
 
@@ -1026,10 +1033,6 @@ public class GenesisItems {
     public static final RegistryObject<Item> ILLUSION_SILK = ITEMS.register("illusion_silk", () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> METAL_FIBER = ITEMS.register("metal_fiber", () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> RED_EYE_SMALL = ITEMS.register("red_eye_small", () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> RED_EYE_MEDIUM = ITEMS.register("red_eye_medium", () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> RED_EYE_LARGE = ITEMS.register("red_eye_large", () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> HARDENED_GLASS_PIECES = ITEMS.register("hardened_glass_pieces", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> HARDENED_RED_GLASS_PIECES = ITEMS.register("hardened_red_glass_pieces", () -> new Item(new Item.Properties()));

@@ -1,0 +1,24 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "texture_size": [2, 2],
+  "textures": {
+    "particle": "genesis:block/red_eye_small",
+    "0": "genesis:block/red_eye_small"
+  },
+  "elements": [
+    {
+      "from": [7, 0, 7],
+      "to": [9, 2, 9],
+      "rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#0"}
+      }
+    }
+  ]
+}

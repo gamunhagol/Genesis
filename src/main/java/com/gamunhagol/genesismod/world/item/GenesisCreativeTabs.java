@@ -329,9 +329,6 @@ public class GenesisCreativeTabs {
 
                 output.accept(GenesisItems.METAL_FIBER.get());
 
-                output.accept(GenesisItems.RED_EYE_SMALL.get());
-                output.accept(GenesisItems.RED_EYE_MEDIUM.get());
-                output.accept(GenesisItems.RED_EYE_LARGE.get());
 
                 output.accept(GenesisItems.HARDENED_GLASS_PIECES.get());
                 output.accept(GenesisItems.HARDENED_RED_GLASS_PIECES.get());

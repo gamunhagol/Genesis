@@ -471,9 +471,7 @@
   "item.genesis.blessed_cloth": "Blessed Cloth",
   "item.genesis.metal_fiber": "Metal Fiber",
 
-  "item.genesis.red_eye_small": "Red Eye (Small)",
-  "item.genesis.red_eye_medium": "Red Eye (Medium)",
-  "item.genesis.red_eye_large": "Red Eye (Large)",
+
 
   "item.genesis.hardened_glass_pieces": "Hardened Glass Pieces",
   "item.genesis.hardened_red_glass_pieces": "Hardened Red Glass Pieces",
@@ -699,6 +697,10 @@
 
   "block.genesis.hardened_glass": "Hardened Glass",
   "block.genesis.hardened_red_glass": "Hardened Red Glass",
+
+  "block.genesis.red_eye_small": "Red Eye (Small)",
+  "block.genesis.red_eye_medium": "Red Eye (Medium)",
+  "block.genesis.red_eye_large": "Red Eye (Large)",
   "block.genesis.red_pearl_of_the_desert": "Red Pearl of the Desert",
 
   "block.genesis.eye_of_the_earth": "Eye of the Earth",
