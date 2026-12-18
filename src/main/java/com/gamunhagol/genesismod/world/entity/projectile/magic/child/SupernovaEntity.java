@@ -282,6 +282,7 @@ public class SupernovaEntity extends MagicEntity {
                 Level.ExplosionInteraction.MOB
         );
 
+        float voidDamage = 30.0F * (explosionPower / this.apexExplosionPower);
         double range = explosionPower;
         AABB voidArea = this.getBoundingBox().inflate(range);
         List<LivingEntity> targets = this.level().getEntitiesOfClass(
@@ -293,7 +294,7 @@ public class SupernovaEntity extends MagicEntity {
         double rSqr = range * range;
         for (LivingEntity target : targets) {
             if (target.distanceToSqr(this) <= rSqr) {
-                target.hurt(this.damageSources().fellOutOfWorld(), 30.0F);
+                target.hurt(this.damageSources().fellOutOfWorld(), voidDamage);
             }
         }
     }

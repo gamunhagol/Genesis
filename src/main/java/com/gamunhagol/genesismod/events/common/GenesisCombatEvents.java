@@ -12,12 +12,13 @@ import com.gamunhagol.genesismod.world.entity.base.ISummonable;
 import com.gamunhagol.genesismod.world.entity.projectile.magic.AbstractMagicDomainEntity;
 import com.gamunhagol.genesismod.world.item.weapon.CatalystItem;
 import com.gamunhagol.genesismod.world.weapon.WeaponDataManager;
+import com.google.common.collect.Multimap;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.damagesource.DamageTypes;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.MobType;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BowItem;
@@ -92,21 +93,38 @@ public class GenesisCombatEvents {
 
         if (snapshot != null && !snapshot.isEmpty()) {
             float attackMultiplier = 1.0f;
+            float finalPhysical = snapshot.physical();
 
             if (attackerEntity instanceof Player player && sourceEntity == attackerEntity) {
                 ItemStack weapon = player.getMainHandItem();
                 float enchantBonus = getEnchantBonus(weapon, target);
-                float baseExpected = (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE) + enchantBonus;
+
+                double totalAttrDmg = player.getAttributeValue(Attributes.ATTACK_DAMAGE);
+                float baseExpected = (float) totalAttrDmg + enchantBonus;
 
                 if (baseExpected > 0.001f) {
                     attackMultiplier = event.getAmount() / baseExpected;
                 }
+
+                double weaponAttrDmg = 0.0;
+                Multimap<Attribute, AttributeModifier> weaponModifiers = weapon.getAttributeModifiers(EquipmentSlot.MAINHAND);
+                for (AttributeModifier mod : weaponModifiers.get(Attributes.ATTACK_DAMAGE)) {
+                    if (mod.getOperation() == AttributeModifier.Operation.ADDITION) {
+                        weaponAttrDmg += mod.getAmount();
+                    }
+                }
+
+                AttributeInstance dmgAttr = player.getAttribute(Attributes.ATTACK_DAMAGE);
+                double baseValue = (dmgAttr != null) ? dmgAttr.getBaseValue() : 1.0;
+                float externalBonus = (float) (totalAttrDmg - (baseValue + weaponAttrDmg));
+
+                finalPhysical = Math.max(0.0f, snapshot.physical() + externalBonus);
             }
 
             target.getPersistentData().putFloat("GenesisAttackMultiplier", attackMultiplier);
 
             if (snapshot.physical() > 0) {
-                event.setAmount(snapshot.physical() * attackMultiplier);
+                event.setAmount(finalPhysical * attackMultiplier);
             }
         }
         else if (attackerEntity instanceof Player player && !event.getSource().isIndirect()) {
@@ -116,6 +134,7 @@ public class GenesisCombatEvents {
             });
         }
     }
+
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onLivingHurtArmor(LivingHurtEvent event) {
