@@ -244,7 +244,6 @@ public class CatalystItem extends Item {
     public boolean isValidRepairItem(ItemStack pToRepair, ItemStack pRepair) {
         if (pToRepair.is(GenesisItems.AMETHYST_WAND.get())) return pRepair.is(Items.AMETHYST_SHARD);
         if (pToRepair.is(GenesisItems.GREEN_STAR_SEAL.get())) return pRepair.is(Items.EMERALD);
-        if (pToRepair.is(GenesisItems.HAND_HARBORING_OBLIVION.get())) return pRepair.is(GenesisItems.SCATTERED_MEMORIES.get());
         return super.isValidRepairItem(pToRepair, pRepair);
     }
 }

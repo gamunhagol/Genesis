@@ -68,8 +68,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 .add(GenesisItems.AMETHYST_WAND.get());
 
         tag(GenesisTags.Items.MIRACLE_SPELLS).add(
-                GenesisItems.GREEN_STAR_SEAL.get(),
-                GenesisItems.HAND_HARBORING_OBLIVION.get());
+                GenesisItems.GREEN_STAR_SEAL.get());
 
 
 
