@@ -36,7 +36,7 @@ import java.util.*;
 @Mod.EventBusSubscriber(modid = GenesisMod.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class BlessingEvents {
 
-    public static final int EARTH_PILLAR_NODE = 10;
+    public static final int EARTH_PILLAR_NODE = 11;
     public static final int FIRE_LAVA_NODE = 5;
 
     private static final List<PillarBuildTask> ACTIVE_PILLARS = new ArrayList<>();
@@ -220,7 +220,7 @@ public class BlessingEvents {
     public static void onPlayerFall(LivingFallEvent event) {
         if (event.getEntity() instanceof Player player) {
             player.getCapability(StatCapabilityProvider.STAT_CAPABILITY).ifPresent(cap -> {
-                if (cap.isNodeActive("god_a", 1) && player.isCrouching()) {
+                if (cap.isNodeActive("god_a", 10) && player.isCrouching()) {
                     event.setDistance(event.getDistance() * 0.3F);
                 }
             });
@@ -231,7 +231,7 @@ public class BlessingEvents {
     public static void onLivingVisibility(LivingEvent.LivingVisibilityEvent event) {
         if (event.getEntity() instanceof Player player) {
             player.getCapability(StatCapabilityProvider.STAT_CAPABILITY).ifPresent(cap -> {
-                if (cap.isNodeActive("god_e", 1)) {
+                if (cap.isNodeActive("god_e", 2)) {
                     event.modifyVisibility(0.65D);
                 }
             });
@@ -245,7 +245,7 @@ public class BlessingEvents {
 
             player.getCapability(StatCapabilityProvider.STAT_CAPABILITY).ifPresent(stats -> {
 
-                if (stats.isNodeActive("god_g", 1)) {
+                if (stats.isNodeActive("god_g", 2)) {
                     Vec3 delta = player.getDeltaMovement();
                     boolean isStationary = delta.horizontalDistanceSqr() < 0.001D && player.onGround() && !player.isUsingItem();
 
@@ -263,7 +263,7 @@ public class BlessingEvents {
                     }
                 }
 
-                if (stats.isNodeActive("god_f", 1)) {
+                if (stats.isNodeActive("god_f", 2)) {
                     if (player.isCrouching()) {
                         stats.setForestSneakTicks(stats.getForestSneakTicks() + 1);
                         if (stats.getForestSneakTicks() >= 200) {

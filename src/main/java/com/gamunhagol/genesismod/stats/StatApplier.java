@@ -101,7 +101,7 @@ public class StatApplier {
 
             float discovery = level * 0.05f;
 
-            if (stats.isNodeUnlocked("god_c", 1)) {
+            if (stats.isNodeUnlocked("god_c", 2)) {
                 discovery += 1.0f;
             }
 
