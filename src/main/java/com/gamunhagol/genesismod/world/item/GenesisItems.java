@@ -1097,6 +1097,25 @@ public class GenesisItems {
     public static final RegistryObject<Item> CELESTIAL_STAR = ITEMS.register("celestial_star", () -> new Item(new Item.Properties().rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> EPONYMOUS_STAR = ITEMS.register("eponymous_star", () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
 
+    public static final RegistryObject<Item> EARTH_SYMBOL = ITEMS.register("earth_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> FIRE_SYMBOL = ITEMS.register("fire_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> WATER_SYMBOL = ITEMS.register("water_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> WIND_SYMBOL = ITEMS.register("wind_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> LIGHTNING_SYMBOL = ITEMS.register("lightning_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> FOREST_SYMBOL = ITEMS.register("forest_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICE_SYMBOL = ITEMS.register("ice_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> COLD_SYMBOL = ITEMS.register("cold_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TRUTH_SYMBOL = ITEMS.register("truth_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DARKNESS_SYMBOL = ITEMS.register("darkness_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> LIGHT_SYMBOL = ITEMS.register("light_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> MOON_SYMBOL = ITEMS.register("moon_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> SUN_SYMBOL = ITEMS.register("sun_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> LIFE_SYMBOL = ITEMS.register("life_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DREAM_SYMBOL = ITEMS.register("dream_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STAR_SYMBOL = ITEMS.register("star_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CREATION_SYMBOL = ITEMS.register("creation_symbol", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DESTRUCTION_SYMBOL = ITEMS.register("destruction_symbol", () -> new Item(new Item.Properties()));
+
 
 
     public static final RegistryObject<Item> TAKRYU_SHEATH = ITEMS.register("takryu_sheath", () -> new Item(new Item.Properties()));

@@ -400,6 +400,27 @@ public class GenesisCreativeTabs {
 
                 output.accept(GenesisItems.CHARGE_STONE.get());
 
+                output.accept(GenesisItems.EARTH_SYMBOL.get());
+                output.accept(GenesisItems.FIRE_SYMBOL.get());
+                output.accept(GenesisItems.WATER_SYMBOL.get());
+                output.accept(GenesisItems.WIND_SYMBOL.get());
+                output.accept(GenesisItems.LIGHTNING_SYMBOL.get());
+                output.accept(GenesisItems.FOREST_SYMBOL.get());
+                output.accept(GenesisItems.ICE_SYMBOL.get());
+                output.accept(GenesisItems.COLD_SYMBOL.get());
+
+                output.accept(GenesisItems.TRUTH_SYMBOL.get());
+                output.accept(GenesisItems.DARKNESS_SYMBOL.get());
+                output.accept(GenesisItems.LIGHT_SYMBOL.get());
+                output.accept(GenesisItems.MOON_SYMBOL.get());
+                output.accept(GenesisItems.SUN_SYMBOL.get());
+                output.accept(GenesisItems.LIFE_SYMBOL.get());
+
+                output.accept(GenesisItems.DREAM_SYMBOL.get());
+                output.accept(GenesisItems.STAR_SYMBOL.get());
+                output.accept(GenesisItems.CREATION_SYMBOL.get());
+                output.accept(GenesisItems.DESTRUCTION_SYMBOL.get());
+
             })
             .title(Component.translatable("itemGroup.genesis.items"))
             .build()

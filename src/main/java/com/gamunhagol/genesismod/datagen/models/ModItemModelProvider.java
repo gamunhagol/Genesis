@@ -381,6 +381,25 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(GenesisItems.CELESTIAL_STAR);
         basicItem(GenesisItems.EPONYMOUS_STAR.get());
 
+        simpleItem(GenesisItems.EARTH_SYMBOL);
+        simpleItem(GenesisItems.FIRE_SYMBOL);
+        simpleItem(GenesisItems.WATER_SYMBOL);
+        simpleItem(GenesisItems.WIND_SYMBOL);
+        simpleItem(GenesisItems.LIGHTNING_SYMBOL);
+        simpleItem(GenesisItems.FOREST_SYMBOL);
+        simpleItem(GenesisItems.ICE_SYMBOL);
+        simpleItem(GenesisItems.COLD_SYMBOL);
+        simpleItem(GenesisItems.TRUTH_SYMBOL);
+        simpleItem(GenesisItems.DARKNESS_SYMBOL);
+        simpleItem(GenesisItems.LIGHT_SYMBOL);
+        simpleItem(GenesisItems.MOON_SYMBOL);
+        simpleItem(GenesisItems.SUN_SYMBOL);
+        simpleItem(GenesisItems.LIFE_SYMBOL);
+        simpleItem(GenesisItems.DREAM_SYMBOL);
+        simpleItem(GenesisItems.STAR_SYMBOL);
+        simpleItem(GenesisItems.CREATION_SYMBOL);
+        simpleItem(GenesisItems.DESTRUCTION_SYMBOL);
+
 
 
         basicItem(GenesisItems.LITTLE_STAR_OF_CLARITY.get());

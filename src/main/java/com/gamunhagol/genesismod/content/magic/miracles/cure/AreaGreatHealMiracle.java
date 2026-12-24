@@ -47,7 +47,7 @@ public class AreaGreatHealMiracle extends MiracleSpell {
 
     @Override
     public MiracleElement getElement() {
-        return MiracleElement.CREATION;
+        return MiracleElement.LIFE;
     }
 
     @Override
