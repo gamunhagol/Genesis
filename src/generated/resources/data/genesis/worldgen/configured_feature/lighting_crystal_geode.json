@@ -4,7 +4,7 @@
     "air_chance": 0.7,
     "structure_path": "genesis:lighting_crystal_geode",
     "target_block": {
-      "Name": "genesis:lighting_crystal_cluster",
+      "Name": "genesis:lightning_crystal_cluster",
       "Properties": {
         "facing": "up",
         "waterlogged": "false"

@@ -40,7 +40,7 @@ public class AddCustomTrades {
         event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, shardSellingAmount)
                 , new ItemStack(GenesisItems.ICE_FLOWER_SHARD.get(), shardRewardAmount),3,10,1));
         event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, shardSellingAmount)
-                , new ItemStack(GenesisItems.LIGHTING_CRYSTAL_SHARD.get(), shardRewardAmount),3,10,1));
+                , new ItemStack(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get(), shardRewardAmount),3,10,1));
         event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, shardSellingAmount)
                 , new ItemStack(GenesisItems.RED_CRYSTAL_SHARD.get(), shardRewardAmount),3,10,1));
         event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, shardSellingAmount)

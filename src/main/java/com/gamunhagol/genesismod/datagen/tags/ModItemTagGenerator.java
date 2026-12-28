@@ -38,7 +38,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 GenesisItems.CITRINE_SHARD.get(),
                 GenesisItems.BLUE_CRYSTAL_SHARD.get(),
                 GenesisItems.WIND_STONE.get(),
-                GenesisItems.LIGHTING_CRYSTAL_SHARD.get(),
+                GenesisItems.LIGHTNING_CRYSTAL_SHARD.get(),
                 GenesisItems.GREEN_AMBER.get(),
                 GenesisItems.ICE_FLOWER_SHARD.get()
         );

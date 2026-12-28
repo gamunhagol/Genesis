@@ -92,9 +92,9 @@ public class GenesisBlocks {
             () -> new AmethystClusterBlock(7, 3, BlockBehaviour.Properties.copy(Blocks.AMETHYST_CLUSTER).sound(SoundType.AMETHYST_CLUSTER).forceSolidOn().noOcclusion()
                     .lightLevel(state -> 5).pushReaction(PushReaction.DESTROY)));
 
-    public static final RegistryObject<Block> LIGHTING_CRYSTAL_BLOCK = register("lighting_crystal_block",
+    public static final RegistryObject<Block> LIGHTNING_CRYSTAL_BLOCK = register("lightning_crystal_block",
             () -> new AmethystBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)));
-    public static final RegistryObject<Block> LIGHTING_CRYSTAL_CLUSTER = register("lighting_crystal_cluster",
+    public static final RegistryObject<Block> LIGHTNING_CRYSTAL_CLUSTER = register("lightning_crystal_cluster",
             () -> new LightingCrystalClusterBlock(7, 3,
                     BlockBehaviour.Properties.copy(Blocks.AMETHYST_CLUSTER)
                             .sound(SoundType.AMETHYST_CLUSTER).forceSolidOn().noOcclusion().lightLevel(state -> 5).pushReaction(PushReaction.DESTROY)

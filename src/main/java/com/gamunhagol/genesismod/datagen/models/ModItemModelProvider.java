@@ -62,7 +62,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(GenesisItems.CITRINE_SHARD);
         simpleItem(GenesisItems.RED_CRYSTAL_SHARD);
         simpleItem(GenesisItems.WIND_STONE);
-        simpleItem(GenesisItems.LIGHTING_CRYSTAL_SHARD);
+        simpleItem(GenesisItems.LIGHTNING_CRYSTAL_SHARD);
         simpleItem(GenesisItems.GREEN_AMBER);
         simpleItem(GenesisItems.ICE_FLOWER_SHARD);
 
@@ -71,7 +71,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         clusterItem(GenesisBlocks.RED_CRYSTAL_CLUSTER);
         clusterItem(GenesisBlocks.GREEN_AMBER_CLUSTER);
         clusterItem(GenesisBlocks.ICE_FLOWER_CLUSTER);
-        clusterItem(GenesisBlocks.LIGHTING_CRYSTAL_CLUSTER);
+        clusterItem(GenesisBlocks.LIGHTNING_CRYSTAL_CLUSTER);
         clusterItem(GenesisBlocks.WIND_STONE_CLUSTER);
 
 

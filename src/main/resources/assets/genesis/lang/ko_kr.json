@@ -15,7 +15,7 @@
   "item.genesis.citrine_shard": "황수정 조각",
   "item.genesis.red_crystal_shard": "적수정 조각",
   "item.genesis.wind_stone": "바람석",
-  "item.genesis.lighting_crystal_shard": "번개수정 조각",
+  "item.genesis.lightning_crystal_shard": "번개수정 조각",
   "item.genesis.green_amber": "녹호박",
   "item.genesis.ice_flower_shard": "얼음 꽃 조각",
 
@@ -693,8 +693,8 @@
   "block.genesis.green_amber_cluster": "녹 호박 덩어리",
   "block.genesis.ice_flower_block": "얼음 꽃 블럭",
   "block.genesis.ice_flower_cluster": "얼음꽃 송이",
-  "block.genesis.lighting_crystal_block": "뇌전 수정 블럭",
-  "block.genesis.lighting_crystal_cluster": "뇌전 수정 군집",
+  "block.genesis.lightning_crystal_block": "뇌전 수정 블럭",
+  "block.genesis.lightinng_crystal_cluster": "뇌전 수정 군집",
   "block.genesis.wind_stone_block": "바람석 블럭",
   "block.genesis.wind_stone_cluster": "바람석 군집",
 

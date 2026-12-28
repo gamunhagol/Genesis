@@ -15,7 +15,7 @@
   "item.genesis.citrine_shard": "Citrine Shard",
   "item.genesis.red_crystal_shard": "Red Crystal Shard",
   "item.genesis.wind_stone": "Wind Stone",
-  "item.genesis.lighting_crystal_shard": "Lighting Crystal Shard",
+  "item.genesis.lightning_crystal_shard": "Lightning Crystal Shard",
   "item.genesis.green_amber": "Green Amber",
   "item.genesis.ice_flower_shard": "Ice Flower Shard",
 
@@ -695,8 +695,8 @@
   "block.genesis.green_amber_cluster": "Green Amber Cluster",
   "block.genesis.ice_flower_block": "Ice Flower Block",
   "block.genesis.ice_flower_cluster": "Ice Flower Cluster",
-  "block.genesis.lighting_crystal_block": "Lighting Crystal Block",
-  "block.genesis.lighting_crystal_cluster": "Lighting Crystal Cluster",
+  "block.genesis.lightning_crystal_block": "Lightning Crystal Block",
+  "block.genesis.lightinng_crystal_cluster": "Lightning Crystal Cluster",
   "block.genesis.wind_stone_block": "Wind Stone Block",
   "block.genesis.wind_stone_cluster": "Wind Stone Cluster",
 

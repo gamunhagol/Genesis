@@ -33,7 +33,7 @@ public class SpiritCompassRecipeMaker {
         addCombine(list, GenesisItems.RED_CRYSTAL_SHARD.get(), "fire", "genesis:red_crystal_cluster");
         addCombine(list, GenesisItems.CITRINE_SHARD.get(), "earth", "genesis:citrine_cluster");
         addCombine(list, GenesisItems.WIND_STONE.get(), "storm", "genesis:wind_stone_cluster");
-        addCombine(list, GenesisItems.LIGHTING_CRYSTAL_SHARD.get(), "lightning", "genesis:lighting_crystal_cluster");
+        addCombine(list, GenesisItems.LIGHTNING_CRYSTAL_SHARD.get(), "lightning", "genesis:lightning_crystal_cluster");
         addCombine(list, GenesisItems.GREEN_AMBER.get(), "plants", "genesis:green_amber_cluster");
         addCombine(list, GenesisItems.ICE_FLOWER_SHARD.get(), "ice", "genesis:ice_flower_cluster");
 

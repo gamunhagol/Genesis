@@ -94,7 +94,7 @@ public class GenesisConfiguredFeatures {
         register(context, LIGHTING_CRYSTAL_GEODE_KEY, GenesisFeatures.GENESIS_CRYSTAL.get(), new GenesisCrystalConfiguration(
                 new ResourceLocation(GenesisMod.MODID, "lighting_crystal_geode"),
                 2,
-                GenesisBlocks.LIGHTING_CRYSTAL_CLUSTER.get().defaultBlockState(),
+                GenesisBlocks.LIGHTNING_CRYSTAL_CLUSTER.get().defaultBlockState(),
                 0.7f,
                 0
         ));

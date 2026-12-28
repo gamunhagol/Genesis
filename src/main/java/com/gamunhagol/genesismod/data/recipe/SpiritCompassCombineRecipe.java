@@ -22,7 +22,7 @@ public class SpiritCompassCombineRecipe extends CustomRecipe {
             GenesisItems.RED_CRYSTAL_SHARD.getId(), "fire",
             GenesisItems.CITRINE_SHARD.getId(), "earth",
             GenesisItems.WIND_STONE.getId(), "storm",
-            GenesisItems.LIGHTING_CRYSTAL_SHARD.getId(), "lightning",
+            GenesisItems.LIGHTNING_CRYSTAL_SHARD.getId(), "lightning",
             GenesisItems.GREEN_AMBER.getId(), "plants",
             GenesisItems.ICE_FLOWER_SHARD.getId(), "ice"
     );

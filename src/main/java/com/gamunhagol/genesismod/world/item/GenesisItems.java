@@ -86,10 +86,10 @@ public class GenesisItems {
     public static final RegistryObject<BlockItem> ICE_FLOWER_CLUSTER = ITEMS.register("ice_flower_cluster",
             () -> new BlockItem(GenesisBlocks.ICE_FLOWER_CLUSTER.get(), new Item.Properties()));
 
-    public static final RegistryObject<BlockItem> LIGHTING_CRYSTAL_BLOCK = ITEMS.register("lighting_crystal_block",
-            () -> new BlockItem(GenesisBlocks.LIGHTING_CRYSTAL_BLOCK.get(), new Item.Properties()));
-    public static final RegistryObject<BlockItem> LIGHTING_CRYSTAL_CLUSTER = ITEMS.register("lighting_crystal_cluster",
-            () -> new BlockItem(GenesisBlocks.LIGHTING_CRYSTAL_CLUSTER.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> LIGHTNING_CRYSTAL_BLOCK = ITEMS.register("lightning_crystal_block",
+            () -> new BlockItem(GenesisBlocks.LIGHTNING_CRYSTAL_BLOCK.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> LIGHTNING_CRYSTAL_CLUSTER = ITEMS.register("lightning_crystal_cluster",
+            () -> new BlockItem(GenesisBlocks.LIGHTNING_CRYSTAL_CLUSTER.get(), new Item.Properties()));
 
     public static final RegistryObject<BlockItem> WIND_STONE_BLOCK = ITEMS.register("wind_stone_block",
             () -> new BlockItem(GenesisBlocks.WIND_STONE_BLOCK.get(), new Item.Properties()));
@@ -191,7 +191,7 @@ public class GenesisItems {
     public static final RegistryObject<Item> CITRINE_SHARD = ITEMS.register("citrine_shard", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> RED_CRYSTAL_SHARD = ITEMS.register("red_crystal_shard", () -> new FuelItem(new Item.Properties(), 20000));
     public static final RegistryObject<Item> WIND_STONE = ITEMS.register("wind_stone", () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> LIGHTING_CRYSTAL_SHARD = ITEMS.register("lighting_crystal_shard", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> LIGHTNING_CRYSTAL_SHARD = ITEMS.register("lightning_crystal_shard", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> GREEN_AMBER = ITEMS.register("green_amber", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ICE_FLOWER_SHARD = ITEMS.register("ice_flower_shard", () -> new Item(new Item.Properties()));
 
@@ -564,8 +564,85 @@ public class GenesisItems {
     public static final RegistryObject<Item> AMETHYST_WAND = ITEMS.register("amethyst_wand",
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
 
+    public static final RegistryObject<Item> CITRINE_WAND = ITEMS.register("citrine_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> RED_CRYSTAL_WAND = ITEMS.register("red_crystal_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> BLUE_CRYSTAL_WAND = ITEMS.register("blue_crystal_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> WIND_STONE_WAND = ITEMS.register("wind_stone_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> LIGHTNING_CRYSTAL_WAND = ITEMS.register("lightning_crystal_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> GREEN_AMBER_WAND = ITEMS.register("green_amber_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+    public static final RegistryObject<Item> ICE_CRYSTAL_WAND = ITEMS.register("ice_crystal_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+
+    public static final RegistryObject<Item> GLASS_WAND = ITEMS.register("glass_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(63)));
+
+    public static final RegistryObject<Item> WHITE_BRANCH_WAND = ITEMS.register("white_branch_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(317)));
+
+    public static final RegistryObject<Item> PEWRIESE_WAND = ITEMS.register("pewriese_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(411)));
+
+    public static final RegistryObject<Item> STAR_BYPRODUCT_WAND = ITEMS.register("star_byproduct_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(317)));
+
+    public static final RegistryObject<Item> EARTH_CRYSTAL_WAND = ITEMS.register("earth_crystal_wand",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(289)));
+
+
+
+
+
+
     public static final RegistryObject<Item> GREEN_STAR_SEAL = ITEMS.register("green_star_seal",
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(211)));
+
+    public static final RegistryObject<Item> CITRINE_SEAL = ITEMS.register("citrine_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> RED_CRYSTAL_SEAL = ITEMS.register("red_crystal_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> BLUE_CRYSTAL_SEAL = ITEMS.register("blue_crystal_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> WIND_STONE_SEAL = ITEMS.register("wind_stone_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> LIGHTNING_CRYSTAL_SEAL = ITEMS.register("lightning_crystal_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> GREEN_AMBER_SEAL = ITEMS.register("green_amber_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+    public static final RegistryObject<Item> ICE_CRYSTAL_SEAL = ITEMS.register("ice_crystal_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+
+    public static final RegistryObject<Item> EARTH_SYMBOL_SEAL = ITEMS.register("earth_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> FIRE_SYMBOL_SEAL = ITEMS.register("fire_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> WATER_SYMBOL_SEAL = ITEMS.register("water_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> WIND_SYMBOL_SEAL = ITEMS.register("wind_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> LIGHTNING_SYMBOL_SEAL = ITEMS.register("lightning_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> FOREST_SYMBOL_SEAL = ITEMS.register("forest_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+    public static final RegistryObject<Item> COLD_SYMBOL_SEAL = ITEMS.register("cold_symbol_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+
+    public static final RegistryObject<Item> EARTHEN_SEAL = ITEMS.register("earthen_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(309)));
+
+    public static final RegistryObject<Item> EARTH_GLYPH_SEAL = ITEMS.register("earth_glyph_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(397)));
+
+    public static final RegistryObject<Item> WHITE_SEAL = ITEMS.register("white_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(354)));
+
+    public static final RegistryObject<Item> PURE_SEAL = ITEMS.register("pure_seal",
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(354)));
 
 
 

@@ -274,7 +274,7 @@ public class GenesisCreativeTabs {
                 output.accept(GenesisItems.CITRINE_SHARD.get());
                 output.accept(GenesisItems.RED_CRYSTAL_SHARD.get());
                 output.accept(GenesisItems.WIND_STONE.get());
-                output.accept(GenesisItems.LIGHTING_CRYSTAL_SHARD.get());
+                output.accept(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get());
                 output.accept(GenesisItems.GREEN_AMBER.get());
                 output.accept(GenesisItems.ICE_FLOWER_SHARD.get());
 

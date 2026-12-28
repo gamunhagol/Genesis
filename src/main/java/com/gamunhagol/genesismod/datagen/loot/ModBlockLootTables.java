@@ -59,7 +59,7 @@ public class ModBlockLootTables extends BlockLootSubProvider {
         this.dropSelf(GenesisBlocks.RED_CRYSTAL_BLOCK.get());
         this.dropSelf(GenesisBlocks.GREEN_AMBER_BLOCK.get());
         this.dropSelf(GenesisBlocks.ICE_FLOWER_BLOCK.get());
-        this.dropSelf(GenesisBlocks.LIGHTING_CRYSTAL_BLOCK.get());
+        this.dropSelf(GenesisBlocks.LIGHTNING_CRYSTAL_BLOCK.get());
         this.dropSelf(GenesisBlocks.WIND_STONE_BLOCK.get());
         this.dropSelf(GenesisBlocks.ELVENIA_BLOCK.get());
         this.dropSelf(GenesisBlocks.WEATHERED_ANCIENT_DRAGON_ROCK.get());
@@ -131,8 +131,8 @@ public class ModBlockLootTables extends BlockLootSubProvider {
                 block -> createCrystalClusterDrops(block, GenesisItems.GREEN_AMBER.get()));
         this.add(GenesisBlocks.ICE_FLOWER_CLUSTER.get(),
                 block -> createCrystalClusterDrops(block, GenesisItems.ICE_FLOWER_SHARD.get()));
-        this.add(GenesisBlocks.LIGHTING_CRYSTAL_CLUSTER.get(),
-                block -> createCrystalClusterDrops(block, GenesisItems.LIGHTING_CRYSTAL_SHARD.get()));
+        this.add(GenesisBlocks.LIGHTNING_CRYSTAL_CLUSTER.get(),
+                block -> createCrystalClusterDrops(block, GenesisItems.LIGHTNING_CRYSTAL_SHARD.get()));
         this.add(GenesisBlocks.WIND_STONE_CLUSTER.get(),
                 block -> createCrystalClusterDrops(block, GenesisItems.WIND_STONE.get()));
 
