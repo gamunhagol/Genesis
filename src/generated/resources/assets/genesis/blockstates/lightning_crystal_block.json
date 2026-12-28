@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "genesis:block/lightning_crystal_block"
+    }
+  }
+}
