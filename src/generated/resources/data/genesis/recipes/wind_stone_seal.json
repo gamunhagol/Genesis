@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": {
+      "item": "genesis:wind_stone"
+    },
+    "b": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    " b ",
+    "bab",
+    " b "
+  ],
+  "result": {
+    "item": "genesis:wind_stone_seal"
+  },
+  "show_notification": true
+}

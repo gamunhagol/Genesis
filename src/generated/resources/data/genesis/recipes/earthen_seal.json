@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": {
+      "item": "genesis:crystals_of_the_land"
+    },
+    "b": {
+      "tag": "forge:stone"
+    }
+  },
+  "pattern": [
+    " b ",
+    "bab",
+    " b "
+  ],
+  "result": {
+    "item": "genesis:earthen_seal"
+  },
+  "show_notification": true
+}

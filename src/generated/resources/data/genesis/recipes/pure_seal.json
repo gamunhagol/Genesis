@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": {
+      "item": "genesis:pyulitela"
+    },
+    "b": {
+      "item": "genesis:pewriese_piece"
+    }
+  },
+  "pattern": [
+    " b ",
+    "bab",
+    " b "
+  ],
+  "result": {
+    "item": "genesis:pure_seal"
+  },
+  "show_notification": true
+}

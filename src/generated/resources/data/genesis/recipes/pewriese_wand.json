@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "genesis:pewriese_piece"
+    },
+    "a": {
+      "item": "genesis:pewriese_crystal"
+    }
+  },
+  "pattern": [
+    " #a",
+    " ##",
+    "#  "
+  ],
+  "result": {
+    "item": "genesis:pewriese_wand"
+  },
+  "show_notification": true
+}

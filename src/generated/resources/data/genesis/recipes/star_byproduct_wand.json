@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "a": {
+      "item": "genesis:star_fragment"
+    }
+  },
+  "pattern": [
+    "  a",
+    " # ",
+    "#  "
+  ],
+  "result": {
+    "item": "genesis:star_byproduct_wand"
+  },
+  "show_notification": true
+}

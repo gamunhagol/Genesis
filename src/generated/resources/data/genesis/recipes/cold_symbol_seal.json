@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "genesis:ice_crystal_seal"
+    },
+    {
+      "item": "genesis:cold_symbol"
+    }
+  ],
+  "result": {
+    "item": "genesis:cold_symbol_seal"
+  }
+}

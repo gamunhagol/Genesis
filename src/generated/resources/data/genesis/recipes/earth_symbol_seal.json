@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "genesis:citrine_seal"
+    },
+    {
+      "item": "genesis:earth_symbol"
+    }
+  ],
+  "result": {
+    "item": "genesis:earth_symbol_seal"
+  }
+}

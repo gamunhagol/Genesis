@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "a": {
+      "item": "genesis:wind_stone"
+    }
+  },
+  "pattern": [
+    "  a",
+    " # ",
+    "#  "
+  ],
+  "result": {
+    "item": "genesis:wind_stone_wand"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:glass"
+    },
+    "a": {
+      "item": "genesis:amethyst_wand"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#a#",
+    " # "
+  ],
+  "result": {
+    "item": "genesis:glass_wand"
+  },
+  "show_notification": true
+}

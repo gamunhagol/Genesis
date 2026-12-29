@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "genesis:wind_stone_seal"
+    },
+    {
+      "item": "genesis:wind_symbol"
+    }
+  ],
+  "result": {
+    "item": "genesis:wind_symbol_seal"
+  }
+}

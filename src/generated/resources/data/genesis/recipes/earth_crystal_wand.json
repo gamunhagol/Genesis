@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "a": {
+      "item": "genesis:crystals_of_the_land"
+    },
+    "b": {
+      "item": "genesis:citrine_shard"
+    }
+  },
+  "pattern": [
+    " ba",
+    " #b",
+    "#  "
+  ],
+  "result": {
+    "item": "genesis:earth_crystal_wand"
+  },
+  "show_notification": true
+}

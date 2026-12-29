@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "a": {
+      "item": "genesis:red_crystal_shard"
+    }
+  },
+  "pattern": [
+    "  a",
+    " # ",
+    "#  "
+  ],
+  "result": {
+    "item": "genesis:red_crystal_wand"
+  },
+  "show_notification": true
+}
