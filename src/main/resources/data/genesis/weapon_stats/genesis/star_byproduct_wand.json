@@ -1,0 +1,36 @@
+{
+  "item": "genesis:star_byproduct_wand",
+  "is_special": false,
+  "damage_growth": 0.01,
+  "base_stats": {
+    "physical": 1.0,
+    "magic": 10.8,
+    "fire": 0.0,
+    "lightning": 0.0,
+    "frost": 0.0,
+    "holy": 0.0,
+    "destruction": 0.0
+  },
+  "requirements": {
+    "strength": 6,
+    "intelligence": 26
+  },
+  "scaling": {
+    "strength": "E",
+    "intelligence": "D"
+  },
+  "scaling_overrides": {
+    "8": {
+      "strength": "E",
+      "intelligence": "C"
+    },
+    "16": {
+      "strength": "E",
+      "intelligence": "B"
+    },
+    "25": {
+      "strength": "D",
+      "intelligence": "A"
+    }
+  }
+}

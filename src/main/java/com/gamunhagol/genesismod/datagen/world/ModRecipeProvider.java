@@ -15,6 +15,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.level.ItemLike;
 import net.minecraftforge.client.model.IQuadTransformer;
+import net.minecraftforge.common.Tags;
 import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
 import yesman.epicfight.world.item.EpicFightItems;
 
@@ -351,6 +352,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
                 .save(pWriter);
 
+        //wand&seal
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.AMETHYST_WAND.get())
                 .pattern("  a")
                 .pattern(" # ")
@@ -360,6 +362,108 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy(getHasName(Items.AMETHYST_SHARD), has(Items.AMETHYST_SHARD))
                 .save(pWriter);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.CITRINE_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.CITRINE_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.CITRINE_SHARD.get()), has(GenesisItems.CITRINE_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.RED_CRYSTAL_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.RED_CRYSTAL_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.RED_CRYSTAL_SHARD.get()), has(GenesisItems.RED_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.BLUE_CRYSTAL_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.BLUE_CRYSTAL_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.BLUE_CRYSTAL_SHARD.get()), has(GenesisItems.BLUE_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.WIND_STONE_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.WIND_STONE.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.WIND_STONE.get()), has(GenesisItems.WIND_STONE.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.LIGHTNING_CRYSTAL_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.LIGHTNING_CRYSTAL_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get()), has(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.GREEN_AMBER_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.GREEN_AMBER.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.GREEN_AMBER.get()), has(GenesisItems.GREEN_AMBER.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.ICE_CRYSTAL_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.ICE_FLOWER_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.ICE_FLOWER_SHARD.get()), has(GenesisItems.ICE_FLOWER_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.GLASS_WAND.get())
+                .pattern(" # ")
+                .pattern("#a#")
+                .pattern(" # ")
+                .define('a', GenesisItems.AMETHYST_WAND.get())
+                .define('#', Items.GLASS)
+                .unlockedBy(getHasName(GenesisItems.AMETHYST_WAND.get()), has(GenesisItems.AMETHYST_WAND.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.PEWRIESE_WAND.get())
+                .pattern(" #a")
+                .pattern(" ##")
+                .pattern("#  ")
+                .define('a', GenesisItems.PEWRIESE_CRYSTAL.get())
+                .define('#', GenesisItems.PEWRIESE_PIECE.get())
+                .unlockedBy(getHasName(GenesisItems.PEWRIESE_CRYSTAL.get()), has(GenesisItems.PEWRIESE_CRYSTAL.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.STAR_BYPRODUCT_WAND.get())
+                .pattern("  a")
+                .pattern(" # ")
+                .pattern("#  ")
+                .define('a', GenesisItems.STAR_FRAGMENT.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.STAR_FRAGMENT.get()), has(GenesisItems.STAR_FRAGMENT.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.EARTH_CRYSTAL_WAND.get())
+                .pattern(" ba")
+                .pattern(" #b")
+                .pattern("#  ")
+                .define('a', GenesisItems.CRYSTALS_OF_THE_LAND.get())
+                .define('b', GenesisItems.CITRINE_SHARD.get())
+                .define('#', Items.STICK)
+                .unlockedBy(getHasName(GenesisItems.CRYSTALS_OF_THE_LAND.get()), has(GenesisItems.CRYSTALS_OF_THE_LAND.get()))
+                .save(pWriter);
+
+
+
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.GREEN_STAR_SEAL.get())
                 .pattern(" b ")
                 .pattern("bab")
@@ -368,6 +472,152 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('b', Items.GOLD_NUGGET)
                 .unlockedBy(getHasName(Items.EMERALD), has(Items.EMERALD))
                 .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.CITRINE_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.CITRINE_SHARD.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.CITRINE_SHARD.get()), has(GenesisItems.CITRINE_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.RED_CRYSTAL_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.RED_CRYSTAL_SHARD.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.RED_CRYSTAL_SHARD.get()), has(GenesisItems.RED_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.BLUE_CRYSTAL_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.BLUE_CRYSTAL_SHARD.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.BLUE_CRYSTAL_SHARD.get()), has(GenesisItems.BLUE_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.WIND_STONE_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.WIND_STONE.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.WIND_STONE.get()), has(GenesisItems.WIND_STONE.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.LIGHTNING_CRYSTAL_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.LIGHTNING_CRYSTAL_SHARD.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get()), has(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.GREEN_AMBER_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.GREEN_AMBER.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.GREEN_AMBER.get()), has(GenesisItems.GREEN_AMBER.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.ICE_CRYSTAL_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.ICE_FLOWER_SHARD.get())
+                .define('b', Items.GOLD_NUGGET)
+                .unlockedBy(getHasName(GenesisItems.ICE_FLOWER_SHARD.get()), has(GenesisItems.ICE_FLOWER_SHARD.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.EARTH_SYMBOL_SEAL.get())
+                .requires(GenesisItems.CITRINE_SEAL.get())
+                .requires(GenesisItems.EARTH_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.CITRINE_SEAL.get()), has(GenesisItems.CITRINE_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.FIRE_SYMBOL_SEAL.get())
+                .requires(GenesisItems.RED_CRYSTAL_SEAL.get())
+                .requires(GenesisItems.FIRE_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.RED_CRYSTAL_SEAL.get()), has(GenesisItems.RED_CRYSTAL_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.WATER_SYMBOL_SEAL.get())
+                .requires(GenesisItems.BLUE_CRYSTAL_SEAL.get())
+                .requires(GenesisItems.WATER_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.BLUE_CRYSTAL_SEAL.get()), has(GenesisItems.BLUE_CRYSTAL_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.WIND_SYMBOL_SEAL.get())
+                .requires(GenesisItems.WIND_STONE_SEAL.get())
+                .requires(GenesisItems.WIND_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.WIND_STONE_SEAL.get()), has(GenesisItems.WIND_STONE_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.LIGHTNING_SYMBOL_SEAL.get())
+                .requires(GenesisItems.LIGHTNING_CRYSTAL_SEAL.get())
+                .requires(GenesisItems.LIGHTNING_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.LIGHTNING_CRYSTAL_SEAL.get()), has(GenesisItems.LIGHTNING_CRYSTAL_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.FOREST_SYMBOL_SEAL.get())
+                .requires(GenesisItems.GREEN_AMBER_SEAL.get())
+                .requires(GenesisItems.FOREST_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.GREEN_AMBER_SEAL.get()), has(GenesisItems.GREEN_AMBER_SEAL.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.COLD_SYMBOL_SEAL.get())
+                .requires(GenesisItems.ICE_CRYSTAL_SEAL.get())
+                .requires(GenesisItems.COLD_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.ICE_CRYSTAL_SEAL.get()), has(GenesisItems.ICE_CRYSTAL_SEAL.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.EARTHEN_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.CRYSTALS_OF_THE_LAND.get())
+                .define('b', Tags.Items.STONE)
+                .unlockedBy(getHasName(GenesisItems.CRYSTALS_OF_THE_LAND.get()), has(GenesisItems.CRYSTALS_OF_THE_LAND.get()))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, GenesisItems.EARTH_GLYPH_SEAL.get())
+                .requires(GenesisItems.EARTHEN_SEAL.get())
+                .requires(GenesisItems.EARTH_SYMBOL.get())
+                .unlockedBy(getHasName(GenesisItems.EARTHEN_SEAL.get()), has(GenesisItems.EARTHEN_SEAL.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.WHITE_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.PEWRIESE_CRYSTAL.get())
+                .define('b', GenesisItems.PEWRIESE_PIECE.get())
+                .unlockedBy(getHasName(GenesisItems.PEWRIESE_CRYSTAL.get()), has(GenesisItems.PEWRIESE_CRYSTAL.get()))
+                .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, GenesisItems.PURE_SEAL.get())
+                .pattern(" b ")
+                .pattern("bab")
+                .pattern(" b ")
+                .define('a', GenesisItems.PYULITELA.get())
+                .define('b', GenesisItems.PEWRIESE_PIECE.get())
+                .unlockedBy(getHasName(GenesisItems.PYULITELA.get()), has(GenesisItems.PYULITELA.get()))
+                .save(pWriter);
+
+
+
+
+
+
+
+
 
 
         //misc

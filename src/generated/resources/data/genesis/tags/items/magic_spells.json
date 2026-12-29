@@ -1,5 +1,17 @@
 {
   "values": [
-    "genesis:amethyst_wand"
+    "genesis:amethyst_wand",
+    "genesis:citrine_wand",
+    "genesis:red_crystal_wand",
+    "genesis:blue_crystal_wand",
+    "genesis:wind_stone_wand",
+    "genesis:lightning_crystal_wand",
+    "genesis:green_amber_wand",
+    "genesis:ice_crystal_wand",
+    "genesis:glass_wand",
+    "genesis:white_branch_wand",
+    "genesis:pewriese_wand",
+    "genesis:star_byproduct_wand",
+    "genesis:earth_crystal_wand"
   ]
 }

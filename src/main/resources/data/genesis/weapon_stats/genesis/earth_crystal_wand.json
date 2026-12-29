@@ -1,0 +1,41 @@
+{
+  "item": "genesis:earth_crystal_wand",
+  "is_special": true,
+  "damage_growth": 0.05,
+  "base_stats": {
+    "physical": 3.0,
+    "magic": 9.5,
+    "fire": 0.0,
+    "lightning": 0.0,
+    "frost": 0.0,
+    "holy": 0.0,
+    "destruction": 0.0
+  },
+  "requirements": {
+    "strength": 6,
+    "intelligence": 20,
+    "arcane": 12
+  },
+  "scaling": {
+    "strength": "E",
+    "intelligence": "D",
+    "arcane": "E"
+  },
+  "scaling_overrides": {
+    "4": {
+      "strength": "E",
+      "intelligence": "C",
+      "arcane": "E"
+    },
+    "7": {
+      "strength": "D",
+      "intelligence": "C",
+      "arcane": "E"
+    },
+    "10": {
+      "strength": "D",
+      "intelligence": "C",
+      "arcane": "B"
+    }
+  }
+}

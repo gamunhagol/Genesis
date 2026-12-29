@@ -64,11 +64,43 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 GenesisItems.AMETHYST_BOOTS.get()
         );
 
-        tag(GenesisTags.Items.MAGIC_SPELLS)
-                .add(GenesisItems.AMETHYST_WAND.get());
+        tag(GenesisTags.Items.MAGIC_SPELLS).add(
+                GenesisItems.AMETHYST_WAND.get(),
+                GenesisItems.CITRINE_WAND.get(),
+                GenesisItems.RED_CRYSTAL_WAND.get(),
+                GenesisItems.BLUE_CRYSTAL_WAND.get(),
+                GenesisItems.WIND_STONE_WAND.get(),
+                GenesisItems.LIGHTNING_CRYSTAL_WAND.get(),
+                GenesisItems.GREEN_AMBER_WAND.get(),
+                GenesisItems.ICE_CRYSTAL_WAND.get(),
+                GenesisItems.GLASS_WAND.get(),
+                GenesisItems.WHITE_BRANCH_WAND.get(),
+                GenesisItems.PEWRIESE_WAND.get(),
+                GenesisItems.STAR_BYPRODUCT_WAND.get(),
+                GenesisItems.EARTH_CRYSTAL_WAND.get()
+        );
 
         tag(GenesisTags.Items.MIRACLE_SPELLS).add(
-                GenesisItems.GREEN_STAR_SEAL.get());
+                GenesisItems.GREEN_STAR_SEAL.get(),
+                GenesisItems.CITRINE_SEAL.get(),
+                GenesisItems.RED_CRYSTAL_SEAL.get(),
+                GenesisItems.BLUE_CRYSTAL_SEAL.get(),
+                GenesisItems.WIND_STONE_SEAL.get(),
+                GenesisItems.LIGHTNING_CRYSTAL_SEAL.get(),
+                GenesisItems.GREEN_AMBER_SEAL.get(),
+                GenesisItems.ICE_CRYSTAL_SEAL.get(),
+                GenesisItems.EARTH_SYMBOL_SEAL.get(),
+                GenesisItems.FIRE_SYMBOL_SEAL.get(),
+                GenesisItems.WATER_SYMBOL_SEAL.get(),
+                GenesisItems.WIND_SYMBOL_SEAL.get(),
+                GenesisItems.LIGHTNING_SYMBOL_SEAL.get(),
+                GenesisItems.FOREST_SYMBOL_SEAL.get(),
+                GenesisItems.COLD_SYMBOL_SEAL.get(),
+                GenesisItems.EARTHEN_SEAL.get(),
+                GenesisItems.EARTH_GLYPH_SEAL.get(),
+                GenesisItems.WHITE_SEAL.get(),
+                GenesisItems.PURE_SEAL.get()
+        );
 
 
 

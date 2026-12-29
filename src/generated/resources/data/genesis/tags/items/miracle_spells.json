@@ -1,5 +1,23 @@
 {
   "values": [
-    "genesis:green_star_seal"
+    "genesis:green_star_seal",
+    "genesis:citrine_seal",
+    "genesis:red_crystal_seal",
+    "genesis:blue_crystal_seal",
+    "genesis:wind_stone_seal",
+    "genesis:lightning_crystal_seal",
+    "genesis:green_amber_seal",
+    "genesis:ice_crystal_seal",
+    "genesis:earth_symbol_seal",
+    "genesis:fire_symbol_seal",
+    "genesis:water_symbol_seal",
+    "genesis:wind_symbol_seal",
+    "genesis:lightning_symbol_seal",
+    "genesis:forest_symbol_seal",
+    "genesis:cold_symbol_seal",
+    "genesis:earthen_seal",
+    "genesis:earth_glyph_seal",
+    "genesis:white_seal",
+    "genesis:pure_seal"
   ]
 }

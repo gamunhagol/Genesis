@@ -1,0 +1,41 @@
+{
+  "item": "genesis:green_amber_wand",
+  "is_special": false,
+  "damage_growth": 0.01,
+  "base_stats": {
+    "physical": 1.5,
+    "magic": 3.3,
+    "fire": 0.0,
+    "lightning": 0.0,
+    "frost": 0.0,
+    "holy": 0.0,
+    "destruction": 0.0
+  },
+  "requirements": {
+    "strength": 6,
+    "intelligence": 10,
+    "arcane": 9
+  },
+  "scaling": {
+    "strength": "E",
+    "intelligence": "E",
+    "arcane": "E"
+  },
+  "scaling_overrides": {
+    "8": {
+      "strength": "E",
+      "intelligence": "D",
+      "arcane": "E"
+    },
+    "16": {
+      "strength": "E",
+      "intelligence": "C",
+      "arcane": "D"
+    },
+    "25": {
+      "strength": "D",
+      "intelligence": "C",
+      "arcane": "D"
+    }
+  }
+}

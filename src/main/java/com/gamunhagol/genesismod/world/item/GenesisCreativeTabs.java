@@ -173,7 +173,52 @@ public class GenesisCreativeTabs {
 
                 output.accept(GenesisItems.AMETHYST_WAND.get());
 
+                output.accept(GenesisItems.CITRINE_WAND.get());
+                output.accept(GenesisItems.RED_CRYSTAL_WAND.get());
+                output.accept(GenesisItems.BLUE_CRYSTAL_WAND.get());
+                output.accept(GenesisItems.WIND_STONE_WAND.get());
+                output.accept(GenesisItems.LIGHTNING_CRYSTAL_WAND.get());
+                output.accept(GenesisItems.GREEN_AMBER_WAND.get());
+                output.accept(GenesisItems.ICE_CRYSTAL_WAND.get());
+
+                output.accept(GenesisItems.GLASS_WAND.get());
+
+                output.accept(GenesisItems.WHITE_BRANCH_WAND.get());
+
+                output.accept(GenesisItems.PEWRIESE_WAND.get());
+
+                output.accept(GenesisItems.STAR_BYPRODUCT_WAND.get());
+
+                output.accept(GenesisItems.EARTH_CRYSTAL_WAND.get());
+
+
                 output.accept(GenesisItems.GREEN_STAR_SEAL.get());
+
+                output.accept(GenesisItems.CITRINE_SEAL.get());
+                output.accept(GenesisItems.RED_CRYSTAL_SEAL.get());
+                output.accept(GenesisItems.BLUE_CRYSTAL_SEAL.get());
+                output.accept(GenesisItems.WIND_STONE_SEAL.get());
+                output.accept(GenesisItems.LIGHTNING_CRYSTAL_SEAL.get());
+                output.accept(GenesisItems.GREEN_AMBER_SEAL.get());
+                output.accept(GenesisItems.ICE_CRYSTAL_SEAL.get());
+
+                output.accept(GenesisItems.EARTH_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.FIRE_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.WATER_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.WIND_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.LIGHTNING_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.FOREST_SYMBOL_SEAL.get());
+                output.accept(GenesisItems.COLD_SYMBOL_SEAL.get());
+
+                output.accept(GenesisItems.EARTHEN_SEAL.get());
+
+                output.accept(GenesisItems.EARTH_GLYPH_SEAL.get());
+
+                output.accept(GenesisItems.WHITE_SEAL.get());
+
+                output.accept(GenesisItems.PURE_SEAL.get());
+
+
 
 
                 output.accept(GenesisItems.PADDED_CHAIN_HELMET.get());

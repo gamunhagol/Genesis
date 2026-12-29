@@ -278,8 +278,48 @@
   "item.genesis.large_arrow": "대형 화살",
 
   "item.genesis.amethyst_wand": "자수정 지팡이",
+  "item.genesis.citrine_wand": "황수정 지팡이",
+  "item.genesis.red_crystal_wand": "적수정 지팡이",
+  "item.genesis.blue_crystal_wand": "청수정 지팡이",
+  "item.genesis.wind_stone_wand": "바람석 지팡이",
+  "item.genesis.lightning_crystal_wand": "번개수정 지팡이",
+  "item.genesis.green_amber_wand": "녹호박 지팡이",
+  "item.genesis.ice_crystal_wand": "얼음수정 지팡이",
+
+  "item.genesis.glass_wand": "유리 지팡이",
+
+  "item.genesis.white_branch_wand": "흰 가지 지팡이",
+
+  "item.genesis.pewriese_wand": "퓨리즌 지팡이",
+
+  "item.genesis.star_byproduct_wand": "별의 부산물 지팡이",
+
+  "item.genesis.earth_crystal_wand": "땅의 결정 지팡이",
+
 
   "item.genesis.green_star_seal": "녹성의 성인",
+  "item.genesis.citrine_seal": "황수정 성인",
+  "item.genesis.red_crystal_seal": "적수정 성인",
+  "item.genesis.blue_crystal_seal": "청수정 성인",
+  "item.genesis.wind_stone_seal": "바람석 성인",
+  "item.genesis.lightning_crystal_seal": "번개수정 성인",
+  "item.genesis.green_amber_seal": "녹호박 성인",
+  "item.genesis.ice_crystal_seal": "얼음수정 성인",
+
+  "item.genesis.earth_symbol_seal": "땅의 문장 성인",
+  "item.genesis.fire_symbol_seal": "불의 문장 성인",
+  "item.genesis.water_symbol_seal": "물의 문장 성인",
+  "item.genesis.wind_symbol_seal": "바람의 문장 성인",
+  "item.genesis.lightning_symbol_seal": "번개의 문장 성인",
+  "item.genesis.forest_symbol_seal": "숲의 문장 성인",
+  "item.genesis.cold_symbol_seal": "냉기의 문장 성인",
+
+  "item.genesis.earthen_seal": "대지의 성인",
+
+  "item.genesis.earth_glyph_seal": "대지의 문장 성인",
+
+  "item.genesis.white_seal": "백색 성인",
+  "item.genesis.pure_seal": "순수의 성인",
 
 
 
@@ -694,7 +734,7 @@
   "block.genesis.ice_flower_block": "얼음 꽃 블럭",
   "block.genesis.ice_flower_cluster": "얼음꽃 송이",
   "block.genesis.lightning_crystal_block": "뇌전 수정 블럭",
-  "block.genesis.lightinng_crystal_cluster": "뇌전 수정 군집",
+  "block.genesis.lightning_crystal_cluster": "뇌전 수정 군집",
   "block.genesis.wind_stone_block": "바람석 블럭",
   "block.genesis.wind_stone_cluster": "바람석 군집",
 

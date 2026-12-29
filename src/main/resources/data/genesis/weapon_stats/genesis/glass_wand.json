@@ -1,0 +1,32 @@
+{
+  "item": "genesis:glass_wand",
+  "is_special": false,
+  "damage_growth": 0.01,
+  "base_stats": {
+    "physical": 1.8,
+    "magic": 6.3,
+    "fire": 0.0,
+    "lightning": 0.0,
+    "frost": 0.0,
+    "holy": 0.0,
+    "destruction": 0.0
+  },
+  "requirements": {
+    "strength": 4,
+    "intelligence": 15
+  },
+  "scaling": {
+    "strength": "E",
+    "intelligence": "D"
+  },
+  "scaling_overrides": {
+    "9": {
+      "strength": "E",
+      "intelligence": "C"
+    },
+    "25": {
+      "strength": "E",
+      "intelligence": "A"
+    }
+  }
+}

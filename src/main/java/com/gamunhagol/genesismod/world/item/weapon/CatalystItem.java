@@ -15,6 +15,7 @@ import com.gamunhagol.genesismod.util.GenesisTags;
 import com.gamunhagol.genesismod.world.capability.spell.ISpellSlot;
 import com.gamunhagol.genesismod.world.capability.spell.SpellSlotProvider;
 import com.gamunhagol.genesismod.world.item.GenesisItems;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -243,7 +244,38 @@ public class CatalystItem extends Item {
     @Override
     public boolean isValidRepairItem(ItemStack pToRepair, ItemStack pRepair) {
         if (pToRepair.is(GenesisItems.AMETHYST_WAND.get())) return pRepair.is(Items.AMETHYST_SHARD);
+        if (pToRepair.is(GenesisItems.CITRINE_WAND.get())) return pRepair.is(GenesisItems.CITRINE_SHARD.get());
+        if (pToRepair.is(GenesisItems.RED_CRYSTAL_WAND.get())) return pRepair.is(GenesisItems.RED_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.BLUE_CRYSTAL_WAND.get())) return pRepair.is(GenesisItems.BLUE_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.WIND_STONE_WAND.get())) return pRepair.is(GenesisItems.WIND_STONE.get());
+        if (pToRepair.is(GenesisItems.LIGHTNING_CRYSTAL_WAND.get())) return pRepair.is(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.GREEN_AMBER_WAND.get())) return pRepair.is(GenesisItems.GREEN_AMBER.get());
+        if (pToRepair.is(GenesisItems.ICE_CRYSTAL_WAND.get())) return pRepair.is(GenesisItems.ICE_FLOWER_SHARD.get());
+        if (pToRepair.is(GenesisItems.GLASS_WAND.get())) return pRepair.is(Items.GLASS);
+        if (pToRepair.is(GenesisItems.PEWRIESE_WAND.get())) return pRepair.is(GenesisItems.PEWRIESE_CRYSTAL.get());
+        if (pToRepair.is(GenesisItems.WHITE_BRANCH_WAND.get())) return pRepair.is(ItemTags.LOGS);
+        if (pToRepair.is(GenesisItems.STAR_BYPRODUCT_WAND.get())) return pRepair.is(GenesisItems.STAR_FRAGMENT.get());
+        if (pToRepair.is(GenesisItems.EARTH_CRYSTAL_WAND.get())) return pRepair.is(GenesisItems.CRYSTALS_OF_THE_LAND.get());
+
         if (pToRepair.is(GenesisItems.GREEN_STAR_SEAL.get())) return pRepair.is(Items.EMERALD);
+        if (pToRepair.is(GenesisItems.CITRINE_SEAL.get())) return pRepair.is(GenesisItems.CITRINE_SHARD.get());
+        if (pToRepair.is(GenesisItems.RED_CRYSTAL_SEAL.get())) return pRepair.is(GenesisItems.RED_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.BLUE_CRYSTAL_SEAL.get())) return pRepair.is(GenesisItems.BLUE_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.WIND_STONE_SEAL.get())) return pRepair.is(GenesisItems.WIND_STONE.get());
+        if (pToRepair.is(GenesisItems.LIGHTNING_CRYSTAL_SEAL.get())) return pRepair.is(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.GREEN_AMBER_SEAL.get())) return pRepair.is(GenesisItems.GREEN_AMBER.get());
+        if (pToRepair.is(GenesisItems.ICE_CRYSTAL_SEAL.get())) return pRepair.is(GenesisItems.ICE_FLOWER_SHARD.get());
+        if (pToRepair.is(GenesisItems.EARTH_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.CITRINE_SHARD.get());
+        if (pToRepair.is(GenesisItems.FIRE_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.RED_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.WATER_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.BLUE_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.WIND_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.WIND_STONE.get());
+        if (pToRepair.is(GenesisItems.LIGHTNING_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.LIGHTNING_CRYSTAL_SHARD.get());
+        if (pToRepair.is(GenesisItems.FOREST_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.GREEN_AMBER.get());
+        if (pToRepair.is(GenesisItems.COLD_SYMBOL_SEAL.get())) return pRepair.is(GenesisItems.ICE_FLOWER_SHARD.get());
+        if (pToRepair.is(GenesisItems.EARTHEN_SEAL.get())) return pRepair.is(GenesisItems.CRYSTALS_OF_THE_LAND.get());
+        if (pToRepair.is(GenesisItems.EARTH_GLYPH_SEAL.get())) return pRepair.is(GenesisItems.CRYSTALS_OF_THE_LAND.get());
+        if (pToRepair.is(GenesisItems.WHITE_SEAL.get())) return pRepair.is(GenesisItems.PEWRIESE_CRYSTAL.get());
+        if (pToRepair.is(GenesisItems.PURE_SEAL.get())) return pRepair.is(GenesisItems.PYULITELA.get());
         return super.isValidRepairItem(pToRepair, pRepair);
     }
 }

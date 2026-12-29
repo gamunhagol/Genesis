@@ -274,8 +274,49 @@
   "item.genesis.large_arrow": "Large Arrow",
 
   "item.genesis.amethyst_wand": "Amethyst Wand",
+  "item.genesis.citrine_wand": "Citrine Wand",
+  "item.genesis.red_crystal_wand": "Red Crystal Wand",
+  "item.genesis.blue_crystal_wand": "Blue Crystal Wand",
+  "item.genesis.wind_stone_wand": "Wind Stone Wand",
+  "item.genesis.lightning_crystal_wand": "Lightning Crystal Wand",
+  "item.genesis.green_amber_wand": "Green Amber Wand",
+  "item.genesis.ice_crystal_wand": "Ice Crystal Wand",
+
+  "item.genesis.glass_wand": "Glass Wand",
+
+  "item.genesis.white_branch_wand": "White Branch Wand",
+
+  "item.genesis.pewriese_wand": "Rewriese Wand",
+
+  "item.genesis.star_byproduct_wand": "Star Byproduct Wand",
+
+  "item.genesis.earth_crystal_wand": "earth Crystal Wand",
+
 
   "item.genesis.green_star_seal": "Viridian Star Seal",
+  "item.genesis.citrine_seal": "Citrine Seal",
+  "item.genesis.red_crystal_seal": "Red Crystal Seal",
+  "item.genesis.blue_crystal_seal": "Blue Crystal Seal",
+  "item.genesis.wind_stone_seal": "Wind Stone Seal",
+  "item.genesis.lightning_crystal_seal": "Lightning Crystal Seal",
+  "item.genesis.green_amber_seal": "Green Amber Seal",
+  "item.genesis.ice_crystal_seal": "Ice Crystal Seal",
+
+  "item.genesis.earth_symbol_seal": "Earth Symbol Seal",
+  "item.genesis.fire_symbol_seal": "Fire Symbol Seal",
+  "item.genesis.water_symbol_seal": "Water Symbol Seal",
+  "item.genesis.wind_symbol_seal": "Wind Symbol Seal",
+  "item.genesis.lightning_symbol_seal": "Lightning Symbol Seal",
+  "item.genesis.forest_symbol_seal": "Forest Symbol Seal",
+  "item.genesis.cold_symbol_seal": "Cold Symbol Seal",
+
+  "item.genesis.earthen_seal": "Earthen Seal",
+
+  "item.genesis.earth_glyph_seal": "Earth Glyph Seal",
+
+  "item.genesis.white_seal": "White Seal",
+  "item.genesis.pure_seal": "Pure Seal",
+
 
 
 
@@ -696,7 +737,7 @@
   "block.genesis.ice_flower_block": "Ice Flower Block",
   "block.genesis.ice_flower_cluster": "Ice Flower Cluster",
   "block.genesis.lightning_crystal_block": "Lightning Crystal Block",
-  "block.genesis.lightinng_crystal_cluster": "Lightning Crystal Cluster",
+  "block.genesis.lightning_crystal_cluster": "Lightning Crystal Cluster",
   "block.genesis.wind_stone_block": "Wind Stone Block",
   "block.genesis.wind_stone_cluster": "Wind Stone Cluster",
 

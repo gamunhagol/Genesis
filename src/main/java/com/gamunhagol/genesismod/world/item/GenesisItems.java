@@ -597,8 +597,6 @@ public class GenesisItems {
 
 
 
-
-
     public static final RegistryObject<Item> GREEN_STAR_SEAL = ITEMS.register("green_star_seal",
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(211)));
 
