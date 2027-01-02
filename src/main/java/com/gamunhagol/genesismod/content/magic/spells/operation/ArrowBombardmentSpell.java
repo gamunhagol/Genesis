@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities;
 import com.gamunhagol.genesismod.world.entity.etc.ArrowBarrageSpawnerEntity;
 import net.minecraft.server.level.ServerLevel;
@@ -14,12 +15,19 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.Map;
+import java.util.Set;
 
 public class ArrowBombardmentSpell extends MagicSpell {
 
     public ArrowBombardmentSpell() {
         super("arrow_bombardment");
     }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.MAGIC);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

@@ -5,15 +5,23 @@ import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities;
 import com.gamunhagol.genesismod.world.entity.mob.summon.SpellElderGuardianEntity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
 import java.util.Map;
+import java.util.Set;
 
 public class HeavyGuardianBeamSpell extends MagicSpell {
     public HeavyGuardianBeamSpell() { super("heavy_guardian_beam"); }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.MAGIC);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

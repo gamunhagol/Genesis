@@ -5,6 +5,7 @@ import com.gamunhagol.genesismod.content.magic.AbstractSpell;
 import com.gamunhagol.genesismod.content.magic.GenesisSpells;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.MiracleSpell;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.network.GenesisNetwork;
 import com.gamunhagol.genesismod.network.server.PacketCastChargedSpell;
 import com.gamunhagol.genesismod.skill.GenesisSkills;
@@ -15,16 +16,15 @@ import com.gamunhagol.genesismod.util.GenesisTags;
 import com.gamunhagol.genesismod.world.capability.spell.ISpellSlot;
 import com.gamunhagol.genesismod.world.capability.spell.SpellSlotProvider;
 import com.gamunhagol.genesismod.world.item.GenesisItems;
+import net.minecraft.ChatFormatting;
+import net.minecraft.network.chat.Component;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.item.UseAnim;
+import net.minecraft.world.item.*;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.Level;
@@ -33,12 +33,40 @@ import yesman.epicfight.client.world.capabilites.entitypatch.player.LocalPlayerP
 import yesman.epicfight.skill.SkillContainer;
 import yesman.epicfight.skill.SkillSlots;
 
+import javax.annotation.Nullable;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 
 public class CatalystItem extends Item {
+    private final Map<SpellTag, Float> tagBonuses = new EnumMap<>(SpellTag.class);
 
     public CatalystItem(Properties properties) {
         super(properties);
+    }
+
+    public CatalystItem addTagBonus(SpellTag tag, float bonus) {
+        if (tag != null && tag != SpellTag.NONE) {
+            this.tagBonuses.put(tag, bonus);
+        }
+        return this;
+    }
+
+    public Map<SpellTag, Float> getTagBonuses() {
+        return this.tagBonuses;
+    }
+
+    public float getTagBonusMultiplier(AbstractSpell spell) {
+        if (spell == null || this.tagBonuses.isEmpty()) {
+            return 1.0f;
+        }
+        float bonus = 0.0f;
+        for (Map.Entry<SpellTag, Float> entry : this.tagBonuses.entrySet()) {
+            if (spell.hasTag(entry.getKey())) {
+                bonus += entry.getValue();
+            }
+        }
+        return 1.0f + bonus;
     }
 
     public boolean canCatalystCastSpell(ItemStack catalyst, AbstractSpell spell) {
@@ -157,7 +185,8 @@ public class CatalystItem extends Item {
 
                     if (!level.isClientSide) {
                         DamageSnapshot catalystPower = WeaponRequirementHelper.calculateTotalDamage(player, stack, 0f);
-                        currentSpell.executeContinuousTick(level, player, catalystPower, ticksUsing);
+                        float finalMultiplier = getTagBonusMultiplier(currentSpell);
+                        currentSpell.executeContinuousTick(level, player, catalystPower, ticksUsing, finalMultiplier);
                     }
                 }
             }
@@ -188,7 +217,8 @@ public class CatalystItem extends Item {
         AbstractSpell currentSpell = getSelectedSpell(player);
         if (currentSpell != null && currentSpell.canCast(player)) {
             DamageSnapshot catalystPower = WeaponRequirementHelper.calculateTotalDamage(player, catalyst, 0f);
-            currentSpell.executeCastCharged(player.level(), player, catalystPower, chargeTicks);
+            float finalMultiplier = getTagBonusMultiplier(currentSpell);
+            currentSpell.executeCastCharged(player.level(), player, catalystPower, chargeTicks, finalMultiplier);
             catalyst.hurtAndBreak(1, player, (p) -> p.broadcastBreakEvent(player.getUsedItemHand()));
         }
     }
@@ -201,7 +231,8 @@ public class CatalystItem extends Item {
         if (spell.canCast(caster)) {
             if (!level.isClientSide) {
                 DamageSnapshot catalystPower = WeaponRequirementHelper.calculateTotalDamage(caster, catalyst, 0f);
-                spell.executeCast(level, caster, catalystPower);
+                float finalMultiplier = getTagBonusMultiplier(spell);
+                spell.executeCast(level, caster, catalystPower, finalMultiplier);
 
                 if (caster instanceof Player player) {
                     catalyst.hurtAndBreak(1, player, (p) -> p.broadcastBreakEvent(caster.getUsedItemHand()));
@@ -230,6 +261,37 @@ public class CatalystItem extends Item {
         });
         return true;
     }
+
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltipComponents, TooltipFlag isAdvanced) {
+        super.appendHoverText(stack, level, tooltipComponents, isAdvanced);
+
+        if (this.tagBonuses.isEmpty()) {
+            return;
+        }
+
+        Component spellType;
+        if (stack.is(GenesisTags.Items.MAGIC_SPELLS)) {
+            spellType = Component.translatable("tooltip.genesis.type.magic");
+        } else if (stack.is(GenesisTags.Items.MIRACLE_SPELLS)) {
+            spellType = Component.translatable("tooltip.genesis.type.miracle");
+        } else {
+            return;
+        }
+
+        for (Map.Entry<SpellTag, Float> entry : this.tagBonuses.entrySet()) {
+            int percent = Math.round(entry.getValue() * 100.0f);
+            if (percent == 0) continue;
+
+            Component tagName = Component.translatable("tooltip.genesis.spell_tag." + entry.getKey().name().toLowerCase());
+            String key = percent > 0 ? "tooltip.genesis.catalyst_bonus.increase" : "tooltip.genesis.catalyst_bonus.decrease";
+
+            tooltipComponents.add(
+                    Component.translatable(key, tagName, spellType, Math.abs(percent))
+            );
+        }
+    }
+
 
     @Override
     public boolean canApplyAtEnchantingTable(ItemStack stack, Enchantment enchantment) {

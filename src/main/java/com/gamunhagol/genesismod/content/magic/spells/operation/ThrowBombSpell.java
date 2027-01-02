@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.network.GenesisNetwork;
 import com.gamunhagol.genesismod.network.client.PacketSyncGrabState;
 import net.minecraft.core.BlockPos;
@@ -21,12 +22,19 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 
 public class ThrowBombSpell extends MagicSpell {
     public ThrowBombSpell() {
         super("throw_bomb");
     }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.MAGIC);
+    }
+
 
 
     @Override

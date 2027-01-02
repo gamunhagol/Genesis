@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.network.GenesisNetwork;
 import com.gamunhagol.genesismod.network.client.PacketSyncSpatialRupture;
 import com.gamunhagol.genesismod.world.border.SpatialRuptureManager;
@@ -15,12 +16,19 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
 import java.util.Map;
+import java.util.Set;
 
 public class SpatialRuptureSpell extends MagicSpell {
 
     public SpatialRuptureSpell() {
         super("spatial_rupture");
     }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.MAGIC);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

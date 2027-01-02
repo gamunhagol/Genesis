@@ -4,15 +4,23 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities; // 엔티티 레지스트리 경로에 맞게 수정
 import com.gamunhagol.genesismod.world.entity.mob.summon.SpellGuardianEntity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
 import java.util.Map;
+import java.util.Set;
 
 public class GuardianBeamSpell extends MagicSpell {
     public GuardianBeamSpell() { super("guardian_beam"); }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.MAGIC);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MiracleElement;
 import com.gamunhagol.genesismod.content.magic.MiracleSpell;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.init.GenesisParticles;
 import com.gamunhagol.genesismod.world.damagesource.GenesisDamageTypes;
 import net.minecraft.core.particles.SimpleParticleType;
@@ -13,11 +14,18 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
 import java.util.Map;
+import java.util.Set;
 
 public class HealMiracle extends MiracleSpell {
     public HealMiracle() {
         super("little_heal");
     }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.NONE);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

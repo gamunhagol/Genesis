@@ -994,7 +994,31 @@
   "tooltip.genesis.spell.memory_cost": "적합도: %s",
 
 
-  "spell.genesis.fireball": "마법: 화염구",
+
+  "tooltip.genesis.type.magic": "마법",
+  "tooltip.genesis.type.miracle": "기적",
+  "tooltip.genesis.spell_tag.earth": "땅",
+  "tooltip.genesis.spell_tag.fire": "불",
+  "tooltip.genesis.spell_tag.water": "물",
+  "tooltip.genesis.spell_tag.wind": "바람",
+  "tooltip.genesis.spell_tag.lightning": "번개",
+  "tooltip.genesis.spell_tag.forest": "숲",
+  "tooltip.genesis.spell_tag.cold": "냉기",
+  "tooltip.genesis.spell_tag.magic": "마법",
+  "tooltip.genesis.spell_tag.holy": "신성",
+  "tooltip.genesis.spell_tag.summon": "소환",
+  "tooltip.genesis.spell_tag.none": "무속성",
+  "tooltip.genesis.catalyst_bonus.increase": "%s의 %s을 %s%% 향상시킨다.",
+  "tooltip.genesis.catalyst_bonus.decrease": "%s의 %s을 %s%% 약화시킨다.",
+
+
+
+
+
+
+
+
+"spell.genesis.fireball": "마법: 화염구",
   "spell.genesis.fireball.desc": "작은 불덩어리를 불러온다.",
   "spell.genesis.large_fireball": "마법: 큰 화염구",
   "spell.genesis.large_fireball.desc": "폭발하는 불덩이를 발사한다.",

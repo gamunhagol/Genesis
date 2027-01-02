@@ -994,6 +994,30 @@
   "tooltip.genesis.spell.memory_cost": "Attunement: %s",
 
 
+
+  "tooltip.genesis.type.magic": "Magic",
+  "tooltip.genesis.type.miracle": "Miracle",
+  "tooltip.genesis.spell_tag.earth": "Earth",
+  "tooltip.genesis.spell_tag.fire": "Fire",
+  "tooltip.genesis.spell_tag.water": "Water",
+  "tooltip.genesis.spell_tag.wind": "Wind",
+  "tooltip.genesis.spell_tag.lightning": "Lightning",
+  "tooltip.genesis.spell_tag.forest": "Forest",
+  "tooltip.genesis.spell_tag.cold": "Cold",
+  "tooltip.genesis.spell_tag.magic": "Magic",
+  "tooltip.genesis.spell_tag.holy": "Holy",
+  "tooltip.genesis.spell_tag.summon": "Summon",
+  "tooltip.genesis.spell_tag.none": "None",
+  "tooltip.genesis.catalyst_bonus.increase": "Enhances %s %s by %s%%.",
+  "tooltip.genesis.catalyst_bonus.decrease": "Weakens %s %s by %s%%.",
+
+
+
+
+
+
+
+
   "spell.genesis.fireball": "Magic: Fireball",
   "spell.genesis.fireball.desc": "Summons a small fireball.",
   "spell.genesis.large_fireball": "Magic: Large Fireball",

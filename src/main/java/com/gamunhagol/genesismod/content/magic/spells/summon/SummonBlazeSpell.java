@@ -3,6 +3,7 @@ package com.gamunhagol.genesismod.content.magic.spells.summon;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.AbstractSummonSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.world.entity.GenesisEntities;
 import com.gamunhagol.genesismod.world.entity.mob.summon.SummonedBlazeEntity;
 import net.minecraft.server.level.ServerLevel;
@@ -12,11 +13,17 @@ import net.minecraft.world.entity.player.Player;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 public class SummonBlazeSpell extends AbstractSummonSpell {
 
     public SummonBlazeSpell() {
         super("summon_blaze");
+    }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.SUMMON);
     }
 
     @Override

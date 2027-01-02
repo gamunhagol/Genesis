@@ -30,6 +30,11 @@ public abstract class AbstractMiracleSummonSpell extends MiracleSpell {
 
     @Override
     protected void onExecute(Level level, LivingEntity caster, DamageSnapshot spellSnapshot) {
+        onExecute(level, caster, spellSnapshot, 1.0f);
+    }
+
+    @Override
+    protected void onExecute(Level level, LivingEntity caster, DamageSnapshot spellSnapshot, float powerMultiplier) {
         if (!(level instanceof ServerLevel serverLevel) || !(caster instanceof Player player)) return;
 
         Mob summonEntity = createSummonEntity(serverLevel, player);
@@ -44,7 +49,7 @@ public abstract class AbstractMiracleSummonSpell extends MiracleSpell {
             summonable.setOwnerUUID(player.getUUID());
 
             int arcaneLevel = WeaponRequirementHelper.getEntityStat(player, StatType.ARCANE);
-            SummonHelper.applyArcaneScaling(summonEntity, arcaneLevel, getDamageScaleRatio());
+            SummonHelper.applyArcaneScaling(summonEntity, arcaneLevel, getDamageScaleRatio() * powerMultiplier);
 
             serverLevel.addFreshEntity(summonEntity);
 

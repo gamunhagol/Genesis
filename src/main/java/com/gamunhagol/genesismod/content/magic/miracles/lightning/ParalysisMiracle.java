@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MiracleElement;
 import com.gamunhagol.genesismod.content.magic.MiracleSpell;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.stats.WeaponRequirementHelper;
 import com.gamunhagol.genesismod.world.effect.GenesisEffects;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -19,11 +20,17 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.ForgeMod;
 
 import java.util.Map;
+import java.util.Set;
 
 public class ParalysisMiracle extends MiracleSpell {
 
     public ParalysisMiracle() {
         super("paralysis");
+    }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.LIGHTNING);
     }
 
     @Override
@@ -53,6 +60,11 @@ public class ParalysisMiracle extends MiracleSpell {
 
     @Override
     protected void onExecute(Level level, LivingEntity caster, DamageSnapshot spellSnapshot) {
+        onExecute(level, caster, spellSnapshot, 1.0f);
+    }
+
+    @Override
+    protected void onExecute(Level level, LivingEntity caster, DamageSnapshot spellSnapshot, float powerMultiplier) {
         if (level.isClientSide) return;
 
         double reach = (caster instanceof Player player)
@@ -67,7 +79,7 @@ public class ParalysisMiracle extends MiracleSpell {
 
             float faithBonusMultiplier = 1.0f + (faith * 0.01f);
             float dedicationMultiplier = getDedicationMultiplier(caster);
-            int finalDuration = Math.round(baseDurationTicks * faithBonusMultiplier * dedicationMultiplier);
+            int finalDuration = Math.round(baseDurationTicks * faithBonusMultiplier * dedicationMultiplier * powerMultiplier);
 
             target.addEffect(new MobEffectInstance(GenesisEffects.PARALYSIS.get(), finalDuration, 0));
         }

@@ -4,6 +4,7 @@ import com.gamunhagol.genesismod.api.DamageSnapshot;
 import com.gamunhagol.genesismod.api.StatType;
 import com.gamunhagol.genesismod.content.magic.MagicSpell;
 import com.gamunhagol.genesismod.content.magic.SorcerySchool;
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
@@ -17,9 +18,16 @@ import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 public class WardenSonicBoomSpell extends MagicSpell {
     public WardenSonicBoomSpell() { super("warden_sonic_boom"); }
+
+    @Override
+    public Set<SpellTag> getTags() {
+        return Set.of(SpellTag.NONE);
+    }
+
 
     @Override
     public Map<StatType, Integer> getRequiredStats() {

@@ -1,5 +1,6 @@
 package com.gamunhagol.genesismod.world.item;
 
+import com.gamunhagol.genesismod.content.magic.SpellTag;
 import com.gamunhagol.genesismod.main.GenesisMod;
 import com.gamunhagol.genesismod.util.GenesisItemTier;
 import com.gamunhagol.genesismod.world.block.GenesisBlocks;
@@ -565,19 +566,19 @@ public class GenesisItems {
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
 
     public static final RegistryObject<Item> CITRINE_WAND = ITEMS.register("citrine_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.EARTH, 0.05f));
     public static final RegistryObject<Item> RED_CRYSTAL_WAND = ITEMS.register("red_crystal_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.FIRE, 0.05f));
     public static final RegistryObject<Item> BLUE_CRYSTAL_WAND = ITEMS.register("blue_crystal_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.WATER, 0.05f));
     public static final RegistryObject<Item> WIND_STONE_WAND = ITEMS.register("wind_stone_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.WIND, 0.05f));
     public static final RegistryObject<Item> LIGHTNING_CRYSTAL_WAND = ITEMS.register("lightning_crystal_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.LIGHTNING, 0.05f));
     public static final RegistryObject<Item> GREEN_AMBER_WAND = ITEMS.register("green_amber_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.FOREST, 0.05f));
     public static final RegistryObject<Item> ICE_CRYSTAL_WAND = ITEMS.register("ice_crystal_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(193)).addTagBonus(SpellTag.COLD, 0.05f));
 
     public static final RegistryObject<Item> GLASS_WAND = ITEMS.register("glass_wand",
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(63)));
@@ -589,10 +590,10 @@ public class GenesisItems {
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(411)));
 
     public static final RegistryObject<Item> STAR_BYPRODUCT_WAND = ITEMS.register("star_byproduct_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(317)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(317)).addTagBonus(SpellTag.MAGIC, 0.075f));
 
     public static final RegistryObject<Item> EARTH_CRYSTAL_WAND = ITEMS.register("earth_crystal_wand",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(289)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(289)).addTagBonus(SpellTag.SUMMON, 0.1f));
 
 
 
@@ -601,46 +602,46 @@ public class GenesisItems {
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(211)));
 
     public static final RegistryObject<Item> CITRINE_SEAL = ITEMS.register("citrine_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.EARTH, 0.05f));
     public static final RegistryObject<Item> RED_CRYSTAL_SEAL = ITEMS.register("red_crystal_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.FIRE, 0.05f));
     public static final RegistryObject<Item> BLUE_CRYSTAL_SEAL = ITEMS.register("blue_crystal_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.WATER, 0.05f));
     public static final RegistryObject<Item> WIND_STONE_SEAL = ITEMS.register("wind_stone_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.WIND, 0.05f));
     public static final RegistryObject<Item> LIGHTNING_CRYSTAL_SEAL = ITEMS.register("lightning_crystal_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.LIGHTNING, 0.05f));
     public static final RegistryObject<Item> GREEN_AMBER_SEAL = ITEMS.register("green_amber_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.FOREST, 0.05f));
     public static final RegistryObject<Item> ICE_CRYSTAL_SEAL = ITEMS.register("ice_crystal_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(181)).addTagBonus(SpellTag.COLD, 0.05f));
 
     public static final RegistryObject<Item> EARTH_SYMBOL_SEAL = ITEMS.register("earth_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> FIRE_SYMBOL_SEAL = ITEMS.register("fire_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> WATER_SYMBOL_SEAL = ITEMS.register("water_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> WIND_SYMBOL_SEAL = ITEMS.register("wind_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> LIGHTNING_SYMBOL_SEAL = ITEMS.register("lightning_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> FOREST_SYMBOL_SEAL = ITEMS.register("forest_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
     public static final RegistryObject<Item> COLD_SYMBOL_SEAL = ITEMS.register("cold_symbol_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(243)).addTagBonus(SpellTag.EARTH, 0.1f));
 
     public static final RegistryObject<Item> EARTHEN_SEAL = ITEMS.register("earthen_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(309)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(309)).addTagBonus(SpellTag.EARTH, 0.15f));
 
     public static final RegistryObject<Item> EARTH_GLYPH_SEAL = ITEMS.register("earth_glyph_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(397)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(397)).addTagBonus(SpellTag.EARTH, 0.175f));
 
     public static final RegistryObject<Item> WHITE_SEAL = ITEMS.register("white_seal",
             () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(354)));
 
     public static final RegistryObject<Item> PURE_SEAL = ITEMS.register("pure_seal",
-            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(354)));
+            () -> new CatalystItem(new Item.Properties().stacksTo(1).durability(354)).addTagBonus(SpellTag.HOLY, 0.1f));
 
 
 
